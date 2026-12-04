@@ -201,7 +201,8 @@
           "tr": "Bandı başlat",
           "en": "Resume ticker",
           "ar": "تشغيل الشريط"
-        }
+        },
+        "showNote": false
       },
       "version": "1.0.0",
       "icon": "payments",
@@ -3964,7 +3965,8 @@
           "tr": "Bandı başlat",
           "en": "Resume ticker",
           "ar": "تشغيل الشريط"
-        }
+        },
+        "showNote": false
       },
       "data": {
         "updatedAt": "2026-12-03T10:00:00+03:00",
