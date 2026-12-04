@@ -6,9 +6,9 @@
     "ar": "القلادات"
   },
   "description": {
-    "tr": "Kolyeler",
-    "en": "Necklaces",
-    "ar": "القلادات"
+    "tr": "",
+    "en": "",
+    "ar": ""
   },
   "keyword": {
     "tr": "",
@@ -18,7 +18,7 @@
   "path": "kolye",
   "icon": "diamond",
   "category": "",
-  "status": "play",
+  "status": "pause",
   "desing": {
     "header": [],
     "body": [
@@ -26,7 +26,7 @@
     ],
     "footer": []
   },
-  "index": 2,
+  "index": 5,
   "url": "",
   "text": {},
   "title": {
@@ -35,5 +35,5 @@
     "ar": "القلادات"
   },
   "date": "2026-10-30T18:37:44.905Z",
-  "update": "2026-11-14T14:37:25.737Z"
+  "update": "2026-12-03T14:02:23.496Z"
 }

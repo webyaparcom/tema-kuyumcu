@@ -1,0 +1,66 @@
+{
+  "id": "44e39b000r",
+  "name": {
+    "tr": "Çeyrek Altın",
+    "en": "Quarter Gold Coin",
+    "ar": "ربع ليرة ذهب"
+  },
+  "description": {
+    "tr": "1,75 gr · 22 ayar (916) · işçilik 30 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+    "en": "1.75 g · 22K (916) · labour 30 per mille. Indicative price; final price set by live rate and weighing.",
+    "ar": "1.75 غ · عيار 22 (916) · المصنعية 30 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "path": "ceyrek",
+  "icon": "diamond",
+  "category": "ziynet-altini",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "r2dxmk"
+    ],
+    "footer": []
+  },
+  "index": 8,
+  "url": "",
+  "text": {
+    "tr": "<p>1,75 gr · 22 ayar (916) · işçilik 30 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.</p><ul><li>Ayar (milyem damgası): 22 ayar (916)</li><li>Ağırlık: 1,75 gr</li><li>İşçilik: 30 milyem</li><li>Has altın gram tabanı (temsilî): 6.050 TL/g</li><li>Darphane standardı: 1,75 g · 22 ayar · Ø 18 mm</li><li><strong>Fiyat (KDV dahil): 10.020 TL</strong></li></ul><p>Fiyat temsilîdir, canlı kur değildir; kesin bedel güncel kur ve mağazada tartımla belirlenir.</p>",
+    "en": "<p>1.75 g · 22K (916) · labour 30 per mille. Indicative price; final price set by live rate and weighing.</p><ul><li>Karat (fineness hallmark): 22K (916)</li><li>Weight: 1.75 g</li><li>Making charge: 30 per mille</li><li>Fine gold base per gram (indicative): 6.050 TL/g</li><li>Mint standard: 1.75 g · 22K · Ø 18 mm</li><li><strong>Price (VAT incl.): 10.020 TL</strong></li></ul><p>Indicative price, not a live rate; the final price is set by the current rate and weighing in store.</p>",
+    "ar": "<p>1.75 غ · عيار 22 (916) · المصنعية 30 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p><ul><li>العيار (دمغة الميليم): عيار 22 (916)</li><li>الوزن: 1.75 غ</li><li>المصنعية: 30 ميليم</li><li>سعر غرام الذهب الخالص (تقديري): 6.050 TL/g</li><li>معيار دار السك: 1.75 غ · عيار 22 · قطر 18 مم</li><li><strong>السعر (شامل الضريبة): 10.020 TL</strong></li></ul><p>السعر تقديري وليس سعرًا حيًا؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن في المتجر.</p>"
+  },
+  "title": {
+    "tr": "Çeyrek Altın",
+    "en": "Quarter Gold Coin",
+    "ar": "ربع ليرة ذهب"
+  },
+  "date": "2026-12-03T14:02:23.199Z",
+  "update": "2026-12-03T21:49:44.350Z",
+  "desc": {
+    "ayar": {
+      "tr": "22 ayar (916)",
+      "en": "22K (916)",
+      "ar": "عيار 22 (916)"
+    },
+    "agirlik": {
+      "tr": "1,75 gr",
+      "en": "1.75 g",
+      "ar": "1.75 غ"
+    },
+    "iscilik": {
+      "tr": "30 milyem",
+      "en": "30 per mille",
+      "ar": "30 ميليم"
+    }
+  },
+  "price": 10020,
+  "stock": 25,
+  "stock_status": "in_stock",
+  "image": "/img/kuyumcu-urun-kolye-2.webp",
+  "badges": [],
+  "sku": "ceyrek"
+}

@@ -36,19 +36,19 @@
       },
       {
         "name": "--color2--",
-        "value": "#F0EADB"
+        "value": "#F3EBDD"
       },
       {
         "name": "--bg--",
-        "value": "#FBF8F1"
+        "value": "#FBF7F0"
       },
       {
         "name": "--text--",
-        "value": "#1B1A17"
+        "value": "#1F1A17"
       },
       {
         "name": "--button--",
-        "value": "#7A5C12"
+        "value": "#8E1F2F"
       },
       {
         "name": "--buttonText--",
@@ -58,27 +58,27 @@
     "dark": [
       {
         "name": "--color1--",
-        "value": "#13211E"
+        "value": "#1E1916"
       },
       {
         "name": "--color2--",
-        "value": "#17272A"
+        "value": "#231D19"
       },
       {
         "name": "--bg--",
-        "value": "#0E1A17"
+        "value": "#15110F"
       },
       {
         "name": "--text--",
-        "value": "#F3EDE0"
+        "value": "#F3EBDD"
       },
       {
         "name": "--button--",
-        "value": "#C9A24B"
+        "value": "#D9A441"
       },
       {
         "name": "--buttonText--",
-        "value": "#14110A"
+        "value": "#15110F"
       }
     ]
   }

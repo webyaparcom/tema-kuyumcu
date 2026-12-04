@@ -1,0 +1,68 @@
+{
+  "id": "4lf52ggcfc",
+  "name": {
+    "tr": "5 Gram Has Altın (Kartlı)",
+    "en": "5 g Fine Gold Bar (Carded)",
+    "ar": "سبيكة ذهب خالص 5 غرامات"
+  },
+  "description": {
+    "tr": "5 gr · 24 ayar (995) · işçilik 15 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+    "en": "5 g · 24K (995) · labour 15 per mille. Indicative price; final price set by live rate and weighing.",
+    "ar": "5 غ · عيار 24 (995) · المصنعية 15 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "path": "gram-5",
+  "icon": "diamond",
+  "category": "yatirim-altini",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "jw3y6i"
+    ],
+    "footer": []
+  },
+  "index": 10,
+  "url": "",
+  "text": {
+    "tr": "<p>5 gr · 24 ayar (995) · işçilik 15 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.</p><ul><li>Ayar (milyem damgası): 24 ayar (995)</li><li>Ağırlık: 5 gr</li><li>İşçilik: 15 milyem</li><li>Has altın gram tabanı (temsilî): 6.050 TL/g</li><li><strong>Fiyat (KDV dahil): 30.550 TL</strong></li></ul><p>Fiyat temsilîdir, canlı kur değildir; kesin bedel güncel kur ve mağazada tartımla belirlenir.</p>",
+    "en": "<p>5 g · 24K (995) · labour 15 per mille. Indicative price; final price set by live rate and weighing.</p><ul><li>Karat (fineness hallmark): 24K (995)</li><li>Weight: 5 g</li><li>Making charge: 15 per mille</li><li>Fine gold base per gram (indicative): 6.050 TL/g</li><li><strong>Price (VAT incl.): 30.550 TL</strong></li></ul><p>Indicative price, not a live rate; the final price is set by the current rate and weighing in store.</p>",
+    "ar": "<p>5 غ · عيار 24 (995) · المصنعية 15 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p><ul><li>العيار (دمغة الميليم): عيار 24 (995)</li><li>الوزن: 5 غ</li><li>المصنعية: 15 ميليم</li><li>سعر غرام الذهب الخالص (تقديري): 6.050 TL/g</li><li><strong>السعر (شامل الضريبة): 30.550 TL</strong></li></ul><p>السعر تقديري وليس سعرًا حيًا؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن في المتجر.</p>"
+  },
+  "title": {
+    "tr": "5 Gram Has Altın (Kartlı)",
+    "en": "5 g Fine Gold Bar (Carded)",
+    "ar": "سبيكة ذهب خالص 5 غرامات"
+  },
+  "date": "2026-12-03T14:02:23.173Z",
+  "update": "2026-12-03T21:49:44.335Z",
+  "desc": {
+    "ayar": {
+      "tr": "24 ayar (995)",
+      "en": "24K (995)",
+      "ar": "عيار 24 (995)"
+    },
+    "agirlik": {
+      "tr": "5 gr",
+      "en": "5 g",
+      "ar": "5 غ"
+    },
+    "iscilik": {
+      "tr": "15 milyem",
+      "en": "15 per mille",
+      "ar": "15 ميليم"
+    }
+  },
+  "price": 30550,
+  "stock": 25,
+  "stock_status": "in_stock",
+  "image": "/img/kuyumcu-hero-vitrin.webp",
+  "badges": [
+    "new"
+  ],
+  "sku": "gram-5"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "mwc95o3yq1",
+  "name": {
+    "tr": "Ata Altın",
+    "en": "Ata Gold Coin",
+    "ar": "ليرة أتا الذهبية"
+  },
+  "description": {
+    "tr": "7,216 gr · 22 ayar (916) · işçilik 25 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+    "en": "7.216 g · 22K (916) · labour 25 per mille. Indicative price; final price set by live rate and weighing.",
+    "ar": "7.216 غ · عيار 22 (916) · المصنعية 25 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "path": "ata",
+  "icon": "diamond",
+  "category": "ziynet-altini",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "kl8mx4"
+    ],
+    "footer": []
+  },
+  "index": 4,
+  "url": "",
+  "text": {
+    "tr": "<p>7,216 gr · 22 ayar (916) · işçilik 25 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.</p><ul><li>Ayar (milyem damgası): 22 ayar (916)</li><li>Ağırlık: 7,216 gr</li><li>İşçilik: 25 milyem</li><li>Has altın gram tabanı (temsilî): 6.050 TL/g</li><li>Darphane standardı: 7,216 g · 22 ayar · portreli basım</li><li><strong>Fiyat (KDV dahil): 41.080 TL</strong></li></ul><p>Fiyat temsilîdir, canlı kur değildir; kesin bedel güncel kur ve mağazada tartımla belirlenir.</p>",
+    "en": "<p>7.216 g · 22K (916) · labour 25 per mille. Indicative price; final price set by live rate and weighing.</p><ul><li>Karat (fineness hallmark): 22K (916)</li><li>Weight: 7.216 g</li><li>Making charge: 25 per mille</li><li>Fine gold base per gram (indicative): 6.050 TL/g</li><li>Mint standard: 7.216 g · 22K · portrait strike</li><li><strong>Price (VAT incl.): 41.080 TL</strong></li></ul><p>Indicative price, not a live rate; the final price is set by the current rate and weighing in store.</p>",
+    "ar": "<p>7.216 غ · عيار 22 (916) · المصنعية 25 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p><ul><li>العيار (دمغة الميليم): عيار 22 (916)</li><li>الوزن: 7.216 غ</li><li>المصنعية: 25 ميليم</li><li>سعر غرام الذهب الخالص (تقديري): 6.050 TL/g</li><li>معيار دار السك: 7.216 غ · عيار 22 · إصدار بالصورة</li><li><strong>السعر (شامل الضريبة): 41.080 TL</strong></li></ul><p>السعر تقديري وليس سعرًا حيًا؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن في المتجر.</p>"
+  },
+  "title": {
+    "tr": "Ata Altın",
+    "en": "Ata Gold Coin",
+    "ar": "ليرة أتا الذهبية"
+  },
+  "date": "2026-12-03T14:02:23.248Z",
+  "update": "2026-12-03T21:49:44.384Z",
+  "desc": {
+    "ayar": {
+      "tr": "22 ayar (916)",
+      "en": "22K (916)",
+      "ar": "عيار 22 (916)"
+    },
+    "agirlik": {
+      "tr": "7,216 gr",
+      "en": "7.216 g",
+      "ar": "7.216 غ"
+    },
+    "iscilik": {
+      "tr": "25 milyem",
+      "en": "25 per mille",
+      "ar": "25 ميليم"
+    }
+  },
+  "price": 41080,
+  "stock": 25,
+  "stock_status": "in_stock",
+  "image": "/img/kuyumcu-urun-kolye-2.webp",
+  "badges": [],
+  "sku": "ata"
+}

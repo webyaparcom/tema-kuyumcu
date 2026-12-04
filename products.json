@@ -1,6 +1,306 @@
 {
   "data": [
     {
+      "id": "n9lwcmd7cg",
+      "name": {
+        "tr": "22 Ayar Gelin Seti (Kolye + Küpe + Bileklik)",
+        "en": "22K Bridal Set (Necklace + Earrings + Bracelet)",
+        "ar": "طقم عروس عيار 22 (قلادة + أقراط + سوار)"
+      },
+      "description": {
+        "tr": "24 gr · 22 ayar (916) · işçilik 80 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "24 g · 22K (916) · labour 80 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "24 غ · عيار 22 (916) · المصنعية 80 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+      },
+      "path": "set-22",
+      "icon": "diamond",
+      "category": "set",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "v2inq7"
+        ],
+        "footer": []
+      },
+      "index": 0
+    },
+    {
+      "id": "1nnsihc020",
+      "name": {
+        "tr": "22 Ayar Hasır Bilezik",
+        "en": "22K Woven Bangle",
+        "ar": "سوار ذهب مجدول عيار 22"
+      },
+      "description": {
+        "tr": "20 gr · 22 ayar (916) · işçilik 40 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "20 g · 22K (916) · labour 40 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "20 غ · عيار 22 (916) · المصنعية 40 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+      },
+      "path": "hasir-bilezik",
+      "icon": "diamond",
+      "category": "bilezik",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "ccvo5c"
+        ],
+        "footer": []
+      },
+      "index": 1
+    },
+    {
+      "id": "60mhni6ivt",
+      "name": {
+        "tr": "22 Ayar Burma Bilezik",
+        "en": "22K Twisted Bangle",
+        "ar": "سوار ذهب مبروم عيار 22"
+      },
+      "description": {
+        "tr": "15 gr · 22 ayar (916) · işçilik 25 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "15 g · 22K (916) · labour 25 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "15 غ · عيار 22 (916) · المصنعية 25 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+      },
+      "path": "burma-bilezik",
+      "icon": "diamond",
+      "category": "bilezik",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "5xvt8i"
+        ],
+        "footer": []
+      },
+      "index": 2
+    },
+    {
+      "id": "w2rmfqubok",
+      "name": {
+        "tr": "Reşat Altın",
+        "en": "Reşat Gold Coin",
+        "ar": "ليرة رشاد الذهبية"
+      },
+      "description": {
+        "tr": "7,216 gr · 22 ayar (916) · işçilik 60 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "7.216 g · 22K (916) · labour 60 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "7.216 غ · عيار 22 (916) · المصنعية 60 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+      },
+      "path": "resat",
+      "icon": "diamond",
+      "category": "ziynet-altini",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "d9uyjz"
+        ],
+        "footer": []
+      },
+      "index": 3
+    },
+    {
+      "id": "mwc95o3yq1",
+      "name": {
+        "tr": "Ata Altın",
+        "en": "Ata Gold Coin",
+        "ar": "ليرة أتا الذهبية"
+      },
+      "description": {
+        "tr": "7,216 gr · 22 ayar (916) · işçilik 25 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "7.216 g · 22K (916) · labour 25 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "7.216 غ · عيار 22 (916) · المصنعية 25 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+      },
+      "path": "ata",
+      "icon": "diamond",
+      "category": "ziynet-altini",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "kl8mx4"
+        ],
+        "footer": []
+      },
+      "index": 4
+    },
+    {
+      "id": "s8xv5vcdob",
+      "name": {
+        "tr": "Cumhuriyet Altını",
+        "en": "Republic Gold Coin",
+        "ar": "ليرة الجمهورية الذهبية"
+      },
+      "description": {
+        "tr": "7,216 gr · 22 ayar (916) · işçilik 20 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "7.216 g · 22K (916) · labour 20 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "7.216 غ · عيار 22 (916) · المصنعية 20 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+      },
+      "path": "cumhuriyet",
+      "icon": "diamond",
+      "category": "ziynet-altini",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "krllgy"
+        ],
+        "footer": []
+      },
+      "index": 5
+    },
+    {
+      "id": "os2c72ocoi",
+      "name": {
+        "tr": "Tam Altın (Ziynet)",
+        "en": "Full Gold Coin",
+        "ar": "ليرة ذهب كاملة"
+      },
+      "description": {
+        "tr": "7,016 gr · 22 ayar (916) · işçilik 30 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "7.016 g · 22K (916) · labour 30 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "7.016 غ · عيار 22 (916) · المصنعية 30 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+      },
+      "path": "tam",
+      "icon": "diamond",
+      "category": "ziynet-altini",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "p2onl8"
+        ],
+        "footer": []
+      },
+      "index": 6
+    },
+    {
+      "id": "3r5e1niq8u",
+      "name": {
+        "tr": "Yarım Altın",
+        "en": "Half Gold Coin",
+        "ar": "نصف ليرة ذهب"
+      },
+      "description": {
+        "tr": "3,5 gr · 22 ayar (916) · işçilik 30 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "3.5 g · 22K (916) · labour 30 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "3.5 غ · عيار 22 (916) · المصنعية 30 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+      },
+      "path": "yarim",
+      "icon": "diamond",
+      "category": "ziynet-altini",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "4qkup8"
+        ],
+        "footer": []
+      },
+      "index": 7
+    },
+    {
+      "id": "44e39b000r",
+      "name": {
+        "tr": "Çeyrek Altın",
+        "en": "Quarter Gold Coin",
+        "ar": "ربع ليرة ذهب"
+      },
+      "description": {
+        "tr": "1,75 gr · 22 ayar (916) · işçilik 30 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "1.75 g · 22K (916) · labour 30 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "1.75 غ · عيار 22 (916) · المصنعية 30 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+      },
+      "path": "ceyrek",
+      "icon": "diamond",
+      "category": "ziynet-altini",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "r2dxmk"
+        ],
+        "footer": []
+      },
+      "index": 8
+    },
+    {
+      "id": "aws8m6e7dq",
+      "name": {
+        "tr": "10 Gram Has Altın (Kartlı)",
+        "en": "10 g Fine Gold Bar (Carded)",
+        "ar": "سبيكة ذهب خالص 10 غرامات"
+      },
+      "description": {
+        "tr": "10 gr · 24 ayar (995) · işçilik 12 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "10 g · 24K (995) · labour 12 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "10 غ · عيار 24 (995) · المصنعية 12 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+      },
+      "path": "gram-10",
+      "icon": "diamond",
+      "category": "yatirim-altini",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "gu033e"
+        ],
+        "footer": []
+      },
+      "index": 9
+    },
+    {
+      "id": "4lf52ggcfc",
+      "name": {
+        "tr": "5 Gram Has Altın (Kartlı)",
+        "en": "5 g Fine Gold Bar (Carded)",
+        "ar": "سبيكة ذهب خالص 5 غرامات"
+      },
+      "description": {
+        "tr": "5 gr · 24 ayar (995) · işçilik 15 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "5 g · 24K (995) · labour 15 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "5 غ · عيار 24 (995) · المصنعية 15 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+      },
+      "path": "gram-5",
+      "icon": "diamond",
+      "category": "yatirim-altini",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "jw3y6i"
+        ],
+        "footer": []
+      },
+      "index": 10
+    },
+    {
+      "id": "0ucyhhpqet",
+      "name": {
+        "tr": "1 Gram Has Altın (Kartlı)",
+        "en": "1 g Fine Gold Bar (Carded)",
+        "ar": "سبيكة ذهب خالص 1 غرام"
+      },
+      "description": {
+        "tr": "1 gr · 24 ayar (995) · işçilik 20 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+        "en": "1 g · 24K (995) · labour 20 per mille. Indicative price; final price set by live rate and weighing.",
+        "ar": "1 غ · عيار 24 (995) · المصنعية 20 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+      },
+      "path": "gram-1",
+      "icon": "diamond",
+      "category": "yatirim-altini",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "ajm947"
+        ],
+        "footer": []
+      },
+      "index": 11
+    },
+    {
       "id": "xid1ltzpth",
       "name": {
         "tr": "Düz alyans · 22 ayar",
@@ -8,14 +308,14 @@
         "ar": "دبلة زفاف كلاسيكية · عيار 22"
       },
       "description": {
-        "tr": "Klasik düz model, konforlu iç yüzey; ölçü mağazada ücretsiz alınır.",
-        "en": "A classic plain band with a comfort-fit interior; free sizing at the boutique.",
-        "ar": "دبلة كلاسيكية سادة بسطح داخلي مريح؛ القياس مجاني في المتجر."
+        "tr": "",
+        "en": "",
+        "ar": ""
       },
       "path": "duz-alyans-22",
       "icon": "diamond",
       "category": "yuzuk",
-      "status": "play",
+      "status": "pause",
       "desing": {
         "header": [],
         "body": [
@@ -23,7 +323,7 @@
         ],
         "footer": []
       },
-      "index": 0
+      "index": 12
     },
     {
       "id": "e78tgqocs5",
@@ -33,14 +333,14 @@
         "ar": "أقراط قطرة · عيار 14"
       },
       "description": {
-        "tr": "Hafif, günlük ve davet kullanımına uygun.",
-        "en": "Light, for daily and evening wear.",
-        "ar": "خفيفة، تناسب الاستخدام اليومي والسهرات."
+        "tr": "",
+        "en": "",
+        "ar": ""
       },
       "path": "damla-kupe-14",
       "icon": "diamond",
       "category": "kupe",
-      "status": "play",
+      "status": "pause",
       "desing": {
         "header": [],
         "body": [
@@ -48,7 +348,7 @@
         ],
         "footer": []
       },
-      "index": 1
+      "index": 13
     },
     {
       "id": "isckuc1hew",
@@ -58,14 +358,14 @@
         "ar": "سوار سلسلة · عيار 18"
       },
       "description": {
-        "tr": "Halka zincir örgülü, 19 cm.",
-        "en": "Link-chain weave, 19 cm.",
-        "ar": "بنسج سلسلة حلقية، 19 سم."
+        "tr": "",
+        "en": "",
+        "ar": ""
       },
       "path": "zincir-bileklik-18",
       "icon": "diamond",
       "category": "bilezik",
-      "status": "play",
+      "status": "pause",
       "desing": {
         "header": [],
         "body": [
@@ -73,7 +373,7 @@
         ],
         "footer": []
       },
-      "index": 2
+      "index": 14
     },
     {
       "id": "v3jcujk1i1",
@@ -83,14 +383,14 @@
         "ar": "سوار كفّ · عيار 22"
       },
       "description": {
-        "tr": "Ayarlanabilir kapanışlı, sade kelepçe bilezik.",
-        "en": "A plain bangle with an adjustable closure.",
-        "ar": "سوار بسيط بإغلاق قابل للتعديل."
+        "tr": "",
+        "en": "",
+        "ar": ""
       },
       "path": "kelepce-bilezik-22",
       "icon": "diamond",
       "category": "bilezik",
-      "status": "play",
+      "status": "pause",
       "desing": {
         "header": [],
         "body": [
@@ -98,7 +398,7 @@
         ],
         "footer": []
       },
-      "index": 3
+      "index": 15
     },
     {
       "id": "m9a04dybx2",
@@ -108,14 +408,14 @@
         "ar": "قلادة بميدالية · عيار 22"
       },
       "description": {
-        "tr": "Sikke motifli madalyon; zincir dahildir.",
-        "en": "Coin-motif medallion; chain included.",
-        "ar": "ميدالية بنقش عملة؛ السلسلة مشمولة."
+        "tr": "",
+        "en": "",
+        "ar": ""
       },
       "path": "madalyon-kolye-22",
       "icon": "diamond",
       "category": "kolye",
-      "status": "play",
+      "status": "pause",
       "desing": {
         "header": [],
         "body": [
@@ -123,7 +423,7 @@
         ],
         "footer": []
       },
-      "index": 4
+      "index": 16
     },
     {
       "id": "yraqccma4l",
@@ -133,14 +433,14 @@
         "ar": "قلادة سلسلة رفيعة · عيار 14"
       },
       "description": {
-        "tr": "Minik ucu ile günlük kullanıma uygun.",
-        "en": "Suited to daily wear, with a small pendant.",
-        "ar": "مناسبة للاستخدام اليومي مع تعليقة صغيرة."
+        "tr": "",
+        "en": "",
+        "ar": ""
       },
       "path": "ince-zincir-kolye-14",
       "icon": "diamond",
       "category": "kolye",
-      "status": "play",
+      "status": "pause",
       "desing": {
         "header": [],
         "body": [
@@ -148,7 +448,7 @@
         ],
         "footer": []
       },
-      "index": 5
+      "index": 17
     },
     {
       "id": "crfccej234",
@@ -158,14 +458,14 @@
         "ar": "خاتم مبروم · عيار 22"
       },
       "description": {
-        "tr": "Burgu desenli, el işçiliği yüzük.",
-        "en": "A hand-finished ring with a twist pattern.",
-        "ar": "خاتم بنقش مبروم بلمسات يدوية."
+        "tr": "",
+        "en": "",
+        "ar": ""
       },
       "path": "burgu-yuzuk-22",
       "icon": "diamond",
       "category": "yuzuk",
-      "status": "play",
+      "status": "pause",
       "desing": {
         "header": [],
         "body": [
@@ -173,7 +473,7 @@
         ],
         "footer": []
       },
-      "index": 6
+      "index": 18
     },
     {
       "id": "3yl2iox94y",
@@ -183,14 +483,14 @@
         "ar": "دبلة مرصّعة · عيار 18"
       },
       "description": {
-        "tr": "Tek sıra küçük taşlı, konforlu iç yüzey.",
-        "en": "A single row of small stones with a comfort-fit interior.",
-        "ar": "بصف واحد من الأحجار الصغيرة وسطح داخلي مريح."
+        "tr": "",
+        "en": "",
+        "ar": ""
       },
       "path": "tasli-alyans-18",
       "icon": "diamond",
       "category": "yuzuk",
-      "status": "play",
+      "status": "pause",
       "desing": {
         "header": [],
         "body": [
@@ -198,7 +498,7 @@
         ],
         "footer": []
       },
-      "index": 7
+      "index": 19
     },
     {
       "id": "2pomhm3q39",
@@ -208,14 +508,14 @@
         "ar": "خاتم سوليتير · عيار 18"
       },
       "description": {
-        "tr": "Klasik altı tırnak montür; ince ve zarif.",
-        "en": "Classic six-claw setting; slim and elegant.",
-        "ar": "تركيب كلاسيكي بستة مخالب؛ نحيف وأنيق."
+        "tr": "",
+        "en": "",
+        "ar": ""
       },
       "path": "tek-tas-yuzuk-18",
       "icon": "diamond",
       "category": "yuzuk",
-      "status": "play",
+      "status": "pause",
       "desing": {
         "header": [],
         "body": [
@@ -223,7 +523,7 @@
         ],
         "footer": []
       },
-      "index": 8
+      "index": 20
     }
   ],
   "desc": [

@@ -6,9 +6,9 @@
     "ar": "قلادة بميدالية · عيار 22"
   },
   "description": {
-    "tr": "Sikke motifli madalyon; zincir dahildir.",
-    "en": "Coin-motif medallion; chain included.",
-    "ar": "ميدالية بنقش عملة؛ السلسلة مشمولة."
+    "tr": "",
+    "en": "",
+    "ar": ""
   },
   "keyword": {
     "tr": "",
@@ -18,7 +18,7 @@
   "path": "madalyon-kolye-22",
   "icon": "diamond",
   "category": "kolye",
-  "status": "play",
+  "status": "pause",
   "desing": {
     "header": [],
     "body": [
@@ -26,7 +26,7 @@
     ],
     "footer": []
   },
-  "index": 4,
+  "index": 16,
   "url": "",
   "text": {
     "tr": "<p>Sikke motifli madalyon; zincir dahildir.</p><ul><li>Ayar: 22 ayar</li><li>Ağırlık: 6,00 gr</li><li>Gram fiyatı (bilgilendirme amaçlı): 2.870,25 ₺</li><li>Altın bedeli: 17.222,00 ₺</li><li>İşçilik (ayrı): 840,00 ₺</li><li><strong>Toplam: 18.062,00 ₺</strong></li></ul><p>Fiyatlar bilgilendirme amaçlıdır, bağlayıcı değildir; kesin bedel mağazada tartım sonrası belirlenir.</p>",
@@ -39,7 +39,7 @@
     "ar": "قلادة بميدالية · عيار 22"
   },
   "date": "2026-10-30T18:37:44.978Z",
-  "update": "2026-11-14T14:37:25.783Z",
+  "update": "2026-12-03T14:02:23.444Z",
   "desc": {
     "ayar": {
       "tr": "22 ayar",

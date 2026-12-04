@@ -32,15 +32,15 @@
   "multi": false,
   "publishMode": "static",
   "font": {
+    "heading": "playfair-display",
     "body": "inter",
-    "heading": "cormorant-garamond",
     "ar": {
-      "body": "ibm-plex-sans-arabic",
-      "heading": "noto-naskh-arabic"
+      "heading": "rubik",
+      "body": "rubik"
     }
   },
   "colorScheme": "auto",
-  "theme_color": "#7A5C12",
+  "theme_color": "#8E1F2F",
   "seo": {
     "noindex": true
   },
