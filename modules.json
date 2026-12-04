@@ -550,9 +550,9 @@
           "ar": "تم استلام اشتراكك في النشرة. شكرًا لك!"
         },
         "copyright": {
-          "tr": "Zümra Kuyum © 2026 — demo site.",
-          "en": "Zumra Kuyum © 2026 — demo site.",
-          "ar": "Zümra Kuyum © 2026 — موقع تجريبي."
+          "tr": "Cevdet Mücevherat © 2026 — demo site.",
+          "en": "Cevdet Mücevherat © 2026 — demo site.",
+          "ar": "Cevdet Mücevherat © 2026 — موقع تجريبي."
         },
         "newsletter_url": "",
         "newsletter_error": {
@@ -1029,14 +1029,14 @@
         "img": "kuyumcu-atolye-el.webp",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
         "name": {
-          "tr": "Zümra Kuyum",
-          "en": "Zumra Kuyum",
-          "ar": "زمرة كويوم"
+          "tr": "Cevdet Mücevherat",
+          "en": "Cevdet Mücevherat",
+          "ar": "Cevdet Mücevherat"
         },
         "description": {
-          "tr": "Zümra Kuyum, geleneksel kuyumculuğu sade tasarımla buluşturan kurgusal bir demo takı mağazasıdır. Her ürün sertifikalı gelir; gram, ayar ve işçilik ayrı ayrı gösterilir.",
-          "en": "Zumra Kuyum is a fictional demo jewellery boutique that pairs traditional goldsmithing with clean design. Every piece comes with a certificate; weight, karat and making charge are shown separately.",
-          "ar": "زمرة كويوم متجر مجوهرات تجريبي افتراضي يجمع بين صياغة الذهب التقليدية والتصميم البسيط. تأتي كل قطعة بشهادة، ويُعرض الوزن والعيار والمصنعية منفصلة."
+          "tr": "Cevdet Mücevherat, geleneksel kuyumculuğu sade tasarımla buluşturan kurgusal bir demo takı mağazasıdır. Her ürün sertifikalı gelir; gram, ayar ve işçilik ayrı ayrı gösterilir.",
+          "en": "Cevdet Mücevherat is a fictional demo jewellery boutique that pairs traditional goldsmithing with clean design. Every piece comes with a certificate; weight, karat and making charge are shown separately.",
+          "ar": "Cevdet Mücevherat متجر مجوهرات تجريبي افتراضي يجمع بين صياغة الذهب التقليدية والتصميم البسيط. تأتي كل قطعة بشهادة، ويُعرض الوزن والعيار والمصنعية منفصلة."
         },
         "name2": {
           "tr": "Şeffaf fiyat",
