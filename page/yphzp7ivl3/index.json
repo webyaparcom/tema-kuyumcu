@@ -1,14 +1,14 @@
 {
   "id": "yphzp7ivl3",
   "name": {
-    "tr": "Bilezik ve bileklik",
-    "en": "Bangles and bracelets",
-    "ar": "الأساور"
+    "tr": "Bilezik",
+    "en": "Bangles",
+    "ar": "أساور"
   },
   "description": {
-    "tr": "Bilezik ve bileklik",
-    "en": "Bangles and bracelets",
-    "ar": "الأساور"
+    "tr": "Bilezik",
+    "en": "Bangles",
+    "ar": "أساور"
   },
   "keyword": {
     "tr": "",
@@ -26,14 +26,14 @@
     ],
     "footer": []
   },
-  "index": 1,
+  "index": 4,
   "url": "",
   "text": {},
   "title": {
-    "tr": "Bilezik ve bileklik",
-    "en": "Bangles and bracelets",
-    "ar": "الأساور"
+    "tr": "Bilezik",
+    "en": "Bangles",
+    "ar": "أساور"
   },
   "date": "2026-10-30T18:37:44.921Z",
-  "update": "2026-11-14T14:37:25.742Z"
+  "update": "2026-12-03T21:49:44.314Z"
 }

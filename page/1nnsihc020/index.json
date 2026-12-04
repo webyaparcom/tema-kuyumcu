@@ -1,0 +1,66 @@
+{
+  "id": "1nnsihc020",
+  "name": {
+    "tr": "22 Ayar Hasır Bilezik",
+    "en": "22K Woven Bangle",
+    "ar": "سوار ذهب مجدول عيار 22"
+  },
+  "description": {
+    "tr": "20 gr · 22 ayar (916) · işçilik 40 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+    "en": "20 g · 22K (916) · labour 40 per mille. Indicative price; final price set by live rate and weighing.",
+    "ar": "20 غ · عيار 22 (916) · المصنعية 40 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "path": "hasir-bilezik",
+  "icon": "diamond",
+  "category": "bilezik",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "ccvo5c"
+    ],
+    "footer": []
+  },
+  "index": 1,
+  "url": "",
+  "text": {
+    "tr": "<p>20 gr · 22 ayar (916) · işçilik 40 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.</p><ul><li>Ayar (milyem damgası): 22 ayar (916)</li><li>Ağırlık: 20 gr</li><li>İşçilik: 40 milyem</li><li>Has altın gram tabanı (temsilî): 6.050 TL/g</li><li><strong>Fiyat (KDV dahil): 115.680 TL</strong></li></ul><p>Fiyat temsilîdir, canlı kur değildir; kesin bedel güncel kur ve mağazada tartımla belirlenir.</p>",
+    "en": "<p>20 g · 22K (916) · labour 40 per mille. Indicative price; final price set by live rate and weighing.</p><ul><li>Karat (fineness hallmark): 22K (916)</li><li>Weight: 20 g</li><li>Making charge: 40 per mille</li><li>Fine gold base per gram (indicative): 6.050 TL/g</li><li><strong>Price (VAT incl.): 115.680 TL</strong></li></ul><p>Indicative price, not a live rate; the final price is set by the current rate and weighing in store.</p>",
+    "ar": "<p>20 غ · عيار 22 (916) · المصنعية 40 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p><ul><li>العيار (دمغة الميليم): عيار 22 (916)</li><li>الوزن: 20 غ</li><li>المصنعية: 40 ميليم</li><li>سعر غرام الذهب الخالص (تقديري): 6.050 TL/g</li><li><strong>السعر (شامل الضريبة): 115.680 TL</strong></li></ul><p>السعر تقديري وليس سعرًا حيًا؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن في المتجر.</p>"
+  },
+  "title": {
+    "tr": "22 Ayar Hasır Bilezik",
+    "en": "22K Woven Bangle",
+    "ar": "سوار ذهب مجدول عيار 22"
+  },
+  "date": "2026-12-03T14:02:23.289Z",
+  "update": "2026-12-03T21:49:44.409Z",
+  "desc": {
+    "ayar": {
+      "tr": "22 ayar (916)",
+      "en": "22K (916)",
+      "ar": "عيار 22 (916)"
+    },
+    "agirlik": {
+      "tr": "20 gr",
+      "en": "20 g",
+      "ar": "20 غ"
+    },
+    "iscilik": {
+      "tr": "40 milyem",
+      "en": "40 per mille",
+      "ar": "40 ميليم"
+    }
+  },
+  "price": 115680,
+  "stock": 25,
+  "stock_status": "in_stock",
+  "image": "/img/kuyumcu-urun-bilezik-2.webp",
+  "badges": [],
+  "sku": "hasir-bilezik"
+}

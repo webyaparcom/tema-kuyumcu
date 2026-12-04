@@ -100,7 +100,8 @@
           "ar": "عدد المنتجات في السلة"
         },
         "supportPhone": "+90 342 000 00 00",
-        "uyelik": true
+        "uyelik": true,
+        "logoimg": ""
       },
       "version": "1.1.0",
       "icon": "shopping_cart",
@@ -167,9 +168,9 @@
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "speed": 40,
         "title": {
-          "tr": "Bilgilendirme amaçlı altın fiyatları",
-          "en": "Gold prices — for information only",
-          "ar": "أسعار الذهب — للاطلاع فقط"
+          "tr": "Canlı altın fiyatları (demo)",
+          "en": "Live gold prices (demo)",
+          "ar": "أسعار الذهب المباشرة (تجريبي)"
         },
         "karatFmt": {
           "tr": "{n} ayar",
@@ -205,57 +206,107 @@
       "version": "1.0.0",
       "icon": "payments",
       "data": {
-        "updatedAt": "2026-10-30T10:30:00+03:00",
+        "updatedAt": "2026-12-03T10:00:00+03:00",
         "rows": [
           {
             "name": {
-              "tr": "Gram altın",
-              "en": "Gold gram",
-              "ar": "غرام الذهب"
+              "tr": "Gram altın (24 ayar 995)",
+              "en": "Gram gold (24K 995)",
+              "ar": "غرام ذهب (عيار 24)"
             },
             "gram": 1,
             "ayar": 24,
-            "price": 3125.5
+            "price": 6019.75
           },
           {
             "name": {
-              "tr": "22 ayar bilezik",
-              "en": "22K bracelet gold",
-              "ar": "ذهب الأساور"
-            },
-            "gram": 1,
-            "ayar": 22,
-            "price": 2870.25
-          },
-          {
-            "name": {
-              "tr": "18 ayar altın",
-              "en": "18K gold",
-              "ar": "ذهب عيار 18"
-            },
-            "gram": 1,
-            "ayar": 18,
-            "price": 2345.75
-          },
-          {
-            "name": {
-              "tr": "14 ayar altın",
-              "en": "14K gold",
-              "ar": "ذهب عيار 14"
-            },
-            "gram": 1,
-            "ayar": 14,
-            "price": 1830
-          },
-          {
-            "name": {
-              "tr": "Çeyrek (ziynet)",
+              "tr": "Çeyrek altın",
               "en": "Quarter coin",
               "ar": "ربع ليرة"
             },
             "gram": 1.75,
             "ayar": 22,
-            "price": 5120
+            "price": 10020
+          },
+          {
+            "name": {
+              "tr": "Yarım altın",
+              "en": "Half coin",
+              "ar": "نصف ليرة"
+            },
+            "gram": 3.5,
+            "ayar": 22,
+            "price": 20030
+          },
+          {
+            "name": {
+              "tr": "Tam altın",
+              "en": "Full coin",
+              "ar": "ليرة كاملة"
+            },
+            "gram": 7.016,
+            "ayar": 22,
+            "price": 40150
+          },
+          {
+            "name": {
+              "tr": "Cumhuriyet altını",
+              "en": "Republic coin",
+              "ar": "ليرة الجمهورية"
+            },
+            "gram": 7.216,
+            "ayar": 22,
+            "price": 40860
+          },
+          {
+            "name": {
+              "tr": "Ata altın",
+              "en": "Ata coin",
+              "ar": "ليرة أتا"
+            },
+            "gram": 7.216,
+            "ayar": 22,
+            "price": 41080
+          },
+          {
+            "name": {
+              "tr": "Reşat altın",
+              "en": "Reşat coin",
+              "ar": "ليرة رشاد"
+            },
+            "gram": 7.216,
+            "ayar": 22,
+            "price": 42610
+          },
+          {
+            "name": {
+              "tr": "22 ayar bilezik (gram)",
+              "en": "22K bangle gold (per g)",
+              "ar": "ذهب أساور عيار 22 (للغرام)"
+            },
+            "gram": 1,
+            "ayar": 22,
+            "price": 5541.8
+          },
+          {
+            "name": {
+              "tr": "14 ayar altın (gram)",
+              "en": "14K gold (per g)",
+              "ar": "ذهب عيار 14 (للغرام)"
+            },
+            "gram": 1,
+            "ayar": 14,
+            "price": 3539.25
+          },
+          {
+            "name": {
+              "tr": "Gümüş 925 (gram)",
+              "en": "Silver 925 (per g)",
+              "ar": "فضة 925 (للغرام)"
+            },
+            "gram": 1,
+            "ayar": 925,
+            "price": 82
           }
         ]
       },
@@ -836,7 +887,8 @@
         "bgcolor": "var(--mx-site-surface, #ffffff)",
         "pillhover": "#2196f3",
         "border_radius": "24px",
-        "max": "1200px"
+        "max": "1200px",
+        "pillbg": "#ffffff"
       },
       "version": "1.0.1",
       "icon": "bolt",
@@ -1373,7 +1425,46 @@
         "keyframesSlideinFromTransform": {
           "tr": "\r\n        @keyframes slideIn {\r\n          from { transform: translateX(100%); opacity: 0; }\r\n          to { transform: translateX(0); opacity: 1; }\r\n        }\r\n      ",
           "en": "\r\n        @keyframes slideIn {\r\n          from { transform: translateX(100%); opacity: 0; }\r\n          to { transform: translateX(0); opacity: 1; }\r\n        }\r\n      "
-        }
+        },
+        "max": "1200px",
+        "baslik": "",
+        "para": "₺",
+        "urunlerUrl": "urunler",
+        "karsilastirDugme": false,
+        "karsilastirUrl": "",
+        "mxv_hata": {
+          "tr": "Favoriler hesabınızla eşitlenemedi. Liste bu cihazda duruyor.",
+          "en": "Favourites could not be synced with your account. The list is kept on this device."
+        },
+        "mxv_yogun": {
+          "tr": "Çok fazla istek gönderildi; eşitleme biraz sonra yeniden denenecek.",
+          "en": "Too many requests; syncing will be retried shortly."
+        },
+        "mxv_ag": {
+          "tr": "Bağlantı kurulamadı; favoriler şimdilik yalnız bu cihazda.",
+          "en": "Could not connect; favourites are on this device only for now."
+        },
+        "mxv_devre_disi": {
+          "tr": "Bu sitede hesap eşitlemesi etkin değil; favorileriniz yalnız bu cihazda saklanır.",
+          "en": "Account sync is not enabled on this site; your favourites are stored on this device only."
+        },
+        "mxv_misafir": {
+          "tr": "Giriş yaparsanız favorileriniz hesabınıza kaydedilir ve tüm cihazlarınızda görünür.",
+          "en": "Sign in to save your favourites to your account and see them on all your devices."
+        },
+        "mxv_esitlendi": {
+          "tr": "Favorileriniz hesabınızla eşitlendi.",
+          "en": "Your favourites are synced with your account."
+        },
+        "yuvarlak": "14px",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 64%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "uyari": "var(--mx-site-danger, #c62828)"
       },
       "id": "msippr",
       "path": "eticaret-favorilerim",
@@ -1879,79 +1970,98 @@
         "urunlerUrl": "koleksiyonlar",
         "tabsLabel": {
           "tr": "Giriş veya üyelik",
-          "en": "Sign in or register"
+          "en": "Sign in or register",
+          "ar": "تسجيل الدخول أو العضوية"
         },
         "tabGiris": {
           "tr": "Giriş Yap",
-          "en": "Sign In"
+          "en": "Sign In",
+          "ar": "تسجيل الدخول"
         },
         "tabKayit": {
           "tr": "Üye Ol",
-          "en": "Register"
+          "en": "Register",
+          "ar": "إنشاء حساب"
         },
         "baslik": {
           "tr": "Hesabınıza giriş yapın",
-          "en": "Sign in to your account"
+          "en": "Sign in to your account",
+          "ar": "سجّل الدخول إلى حسابك"
         },
         "altBaslik": {
           "tr": "Siparişlerinizi takip edin, adreslerinizi yönetin.",
-          "en": "Track your orders and manage your addresses."
+          "en": "Track your orders and manage your addresses.",
+          "ar": "تابع طلباتك وأدر عناوينك."
         },
         "emailLabel": {
           "tr": "E-posta",
-          "en": "Email"
+          "en": "Email",
+          "ar": "البريد الإلكتروني"
         },
         "emailPlaceholder": {
           "tr": "ornek@eposta.com",
-          "en": "you@example.com"
+          "en": "you@example.com",
+          "ar": "example@email.com"
         },
         "sifreLabel": {
           "tr": "Şifre",
-          "en": "Password"
+          "en": "Password",
+          "ar": "كلمة المرور"
         },
         "sifrePlaceholder": {
           "tr": "Şifreniz",
-          "en": "Your password"
+          "en": "Your password",
+          "ar": "كلمة المرور الخاصة بك"
         },
         "sifreGoster": {
           "tr": "Şifreyi göster",
-          "en": "Show password"
+          "en": "Show password",
+          "ar": "إظهار كلمة المرور"
         },
         "sifreGizle": {
           "tr": "Şifreyi gizle",
-          "en": "Hide password"
+          "en": "Hide password",
+          "ar": "إخفاء كلمة المرور"
         },
         "sifremiUnuttum": {
           "tr": "Şifremi unuttum",
-          "en": "Forgot password?"
+          "en": "Forgot password?",
+          "ar": "نسيت كلمة المرور"
         },
         "girisButon": {
           "tr": "Giriş Yap",
-          "en": "Sign In"
+          "en": "Sign In",
+          "ar": "تسجيل الدخول"
         },
         "hesapYok": {
           "tr": "Hesabınız yok mu?",
-          "en": "No account yet?"
+          "en": "No account yet?",
+          "ar": "ليس لديك حساب؟"
         },
         "kayitOlLink": {
           "tr": "Hemen üye olun",
-          "en": "Create one now"
+          "en": "Create one now",
+          "ar": "أنشئ حسابًا الآن"
         },
         "girisliMetin": {
           "tr": "Zaten giriş yaptınız:",
-          "en": "You are already signed in:"
+          "en": "You are already signed in:",
+          "ar": "لقد سجّلت الدخول بالفعل:"
         },
         "hesabimaGit": {
           "tr": "Hesabıma Git",
-          "en": "Go to My Account"
+          "en": "Go to My Account",
+          "ar": "اذهب إلى حسابي"
         },
         "cikisYap": {
           "tr": "Çıkış Yap",
-          "en": "Sign Out"
+          "en": "Sign Out",
+          "ar": "تسجيل الخروج"
         },
         "basariMetin": {
           "tr": "Giriş başarılı, yönlendiriliyorsunuz…",
-          "en": "Signed in, redirecting…"
+          "en": "Signed in, redirecting…",
+          "ar": "تم تسجيل الدخول، جارٍ تحويلك…"
         },
         "yokBaslik": {
           "tr": "Demo sitede üye girişi kapalı",
@@ -1970,23 +2080,28 @@
         },
         "zorunluMesaj": {
           "tr": "Bu alan zorunludur",
-          "en": "This field is required"
+          "en": "This field is required",
+          "ar": "هذا الحقل مطلوب"
         },
         "emailGecersiz": {
           "tr": "Geçerli bir e-posta adresi girin",
-          "en": "Enter a valid email address"
+          "en": "Enter a valid email address",
+          "ar": "أدخل بريدًا إلكترونيًا صالحًا"
         },
         "errGeneric": {
           "tr": "İşlem tamamlanamadı. Lütfen tekrar deneyin.",
-          "en": "Something went wrong. Please try again."
+          "en": "Something went wrong. Please try again.",
+          "ar": "تعذّر إتمام العملية. يُرجى المحاولة مرة أخرى."
         },
         "errTimeout": {
           "tr": "Sunucu yanıt vermedi. Lütfen tekrar deneyin.",
-          "en": "The server did not respond. Please try again."
+          "en": "The server did not respond. Please try again.",
+          "ar": "لم يستجب الخادم. يُرجى المحاولة مرة أخرى."
         },
         "errNetwork": {
           "tr": "Bağlantı kurulamadı. İnternet bağlantınızı kontrol edin.",
-          "en": "Could not connect. Check your internet connection."
+          "en": "Could not connect. Check your internet connection.",
+          "ar": "تعذّر الاتصال. تحقّق من اتصالك بالإنترنت."
         }
       },
       "category": "e-commerce",
@@ -2497,7 +2612,9 @@
           "tr": "Güvenli alışveriş",
           "en": "Secure shopping",
           "ar": "تسوق آمن"
-        }
+        },
+        "kuponAlani": false,
+        "demoKuponlar": ""
       },
       "data": [],
       "category": "e-commerce",
@@ -3788,7 +3905,9 @@
           "en": "Clear filters",
           "ar": "مسح عوامل التصفية"
         },
-        "urlState": true
+        "urlState": true,
+        "favoriDugme": false,
+        "favcolor": "#e53935"
       },
       "data": [],
       "id": "fo1y1g",
@@ -3812,9 +3931,9 @@
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "speed": 40,
         "title": {
-          "tr": "Bilgilendirme amaçlı altın fiyatları",
-          "en": "Gold prices — for information only",
-          "ar": "أسعار الذهب — للاطلاع فقط"
+          "tr": "Canlı altın fiyatları (demo)",
+          "en": "Live gold prices (demo)",
+          "ar": "أسعار الذهب المباشرة (تجريبي)"
         },
         "karatFmt": {
           "tr": "{n} ayar",
@@ -3847,7 +3966,111 @@
           "ar": "تشغيل الشريط"
         }
       },
-      "data": [],
+      "data": {
+        "updatedAt": "2026-12-03T10:00:00+03:00",
+        "rows": [
+          {
+            "name": {
+              "tr": "Gram altın (24 ayar 995)",
+              "en": "Gram gold (24K 995)",
+              "ar": "غرام ذهب (عيار 24)"
+            },
+            "gram": 1,
+            "ayar": 24,
+            "price": 6019.75
+          },
+          {
+            "name": {
+              "tr": "Çeyrek altın",
+              "en": "Quarter coin",
+              "ar": "ربع ليرة"
+            },
+            "gram": 1.75,
+            "ayar": 22,
+            "price": 10020
+          },
+          {
+            "name": {
+              "tr": "Yarım altın",
+              "en": "Half coin",
+              "ar": "نصف ليرة"
+            },
+            "gram": 3.5,
+            "ayar": 22,
+            "price": 20030
+          },
+          {
+            "name": {
+              "tr": "Tam altın",
+              "en": "Full coin",
+              "ar": "ليرة كاملة"
+            },
+            "gram": 7.016,
+            "ayar": 22,
+            "price": 40150
+          },
+          {
+            "name": {
+              "tr": "Cumhuriyet altını",
+              "en": "Republic coin",
+              "ar": "ليرة الجمهورية"
+            },
+            "gram": 7.216,
+            "ayar": 22,
+            "price": 40860
+          },
+          {
+            "name": {
+              "tr": "Ata altın",
+              "en": "Ata coin",
+              "ar": "ليرة أتا"
+            },
+            "gram": 7.216,
+            "ayar": 22,
+            "price": 41080
+          },
+          {
+            "name": {
+              "tr": "Reşat altın",
+              "en": "Reşat coin",
+              "ar": "ليرة رشاد"
+            },
+            "gram": 7.216,
+            "ayar": 22,
+            "price": 42610
+          },
+          {
+            "name": {
+              "tr": "22 ayar bilezik (gram)",
+              "en": "22K bangle gold (per g)",
+              "ar": "ذهب أساور عيار 22 (للغرام)"
+            },
+            "gram": 1,
+            "ayar": 22,
+            "price": 5541.8
+          },
+          {
+            "name": {
+              "tr": "14 ayar altın (gram)",
+              "en": "14K gold (per g)",
+              "ar": "ذهب عيار 14 (للغرام)"
+            },
+            "gram": 1,
+            "ayar": 14,
+            "price": 3539.25
+          },
+          {
+            "name": {
+              "tr": "Gümüş 925 (gram)",
+              "en": "Silver 925 (per g)",
+              "ar": "فضة 925 (للغرام)"
+            },
+            "gram": 1,
+            "ayar": 925,
+            "price": 82
+          }
+        ]
+      },
       "tags": [
         "kuyumcu",
         "altın",
@@ -4458,7 +4681,38 @@
           "tr": "Randevu talebi\nTarih: {date}\nSaat: {time}\nHizmet: {service}\nAd: {name}\nTelefon: {phone}\nNot: {note}",
           "en": "Booking request\nDate: {date}\nTime: {time}\nService: {service}\nName: {name}\nPhone: {phone}\nNote: {note}",
           "ar": "طلب حجز\nالتاريخ: {date}\nالوقت: {time}\nالخدمة: {service}\nالاسم: {name}\nالهاتف: {phone}\nملاحظة: {note}"
-        }
+        },
+        "mode": "randevu",
+        "demo": true,
+        "badge": {
+          "tr": "Randevu",
+          "en": "Appointment",
+          "ar": "موعد"
+        },
+        "location": {
+          "tr": "Mağaza — Kuyumcular Çarşısı No: 7 (kurgusal adres)",
+          "en": "Boutique — 7 Jewellers’ Bazaar (fictional address)",
+          "ar": "المتجر — سوق الصاغة رقم 7 (عنوان افتراضي)"
+        },
+        "staff": [
+          {
+            "id": "p1",
+            "name": {
+              "tr": "Kuyumcu usta",
+              "en": "Master goldsmith",
+              "ar": "الصائغ الماهر"
+            },
+            "role": {
+              "tr": "Tasarım ve üretim (kurgusal)",
+              "en": "Design and production (fictional)",
+              "ar": "التصميم والإنتاج (افتراضي)"
+            },
+            "services": [
+              "s1",
+              "s2"
+            ]
+          }
+        ]
       },
       "id": "fkgtel",
       "path": "randevu-formu-2",
@@ -4742,7 +4996,12 @@
           "tr": "Bu ürün için açıklama eklenmemiş.",
           "en": "No description added for this product.",
           "ar": "لم تتم إضافة وصف لهذا المنتج."
-        }
+        },
+        "favoriDugme": false,
+        "karsilastirDugme": false,
+        "karsilastirUrl": "",
+        "fiyatAlarmDugme": false,
+        "favcolor": "#e53935"
       },
       "data": [],
       "id": "wzqs32",
@@ -6171,6 +6430,1998 @@
       "path": "teknik-tablo",
       "local": "body",
       "index": 43
+    },
+    {
+      "name": "Taksit Tablosu — banka × taksit",
+      "description": "Ürün sayfasında taksit seçenekleri (Ticimax/İdeaSoft paritesi #41): her kart programı için taksit sayısı, aylık ödeme ve toplam tutar. Fiyat sunucuda sayfa kaydından (page.price); oranlar desing.bankalar[].oranlar (vade farkı %), gösterilen taksitler desing.taksitler, taksit başına alt sınır desing.minTaksit. Faizsiz satır vurgulanır. Fiyat yoksa ya da ürün sayfası değilse blok basılmaz. Metinler lang.json (@installment-*@); sayılar sayfa diliyle; mantıksal CSS → RTL. Tutarlar bilgi amaçlıdır; kesin tutar ödeme adımında hesaplanır.",
+      "version": "1.0.0",
+      "icon": "credit_card",
+      "category": "e-commerce",
+      "subCategory": "pdp",
+      "tags": [
+        "eticaret",
+        "taksit",
+        "installment",
+        "pdp",
+        "banka",
+        "parite",
+        "rtl"
+      ],
+      "desing": {
+        "max": "1200px",
+        "baslik": "",
+        "para": "₺",
+        "taksitler": "1,2,3,6,9,12",
+        "minTaksit": 0,
+        "yuvarlak": "16px",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 64%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "bankalar": [
+          {
+            "ad": "Bonus",
+            "oranlar": {
+              "1": 0,
+              "2": 0,
+              "3": 3.49,
+              "6": 6.89,
+              "9": 10.39,
+              "12": 13.99
+            }
+          },
+          {
+            "ad": "World",
+            "oranlar": {
+              "1": 0,
+              "2": 1.99,
+              "3": 3.59,
+              "6": 6.99,
+              "9": 10.49,
+              "12": 14.19
+            }
+          },
+          {
+            "ad": "Maximum",
+            "oranlar": {
+              "1": 0,
+              "2": 1.89,
+              "3": 3.39,
+              "6": 6.79,
+              "9": 10.29,
+              "12": 13.89
+            }
+          },
+          {
+            "ad": "Axess",
+            "oranlar": {
+              "1": 0,
+              "3": 3.69,
+              "6": 7.09,
+              "9": 10.59,
+              "12": 14.29
+            }
+          }
+        ]
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": true,
+        "kaynak": "page (price) + desing.bankalar",
+        "alanlar": {
+          "bankalar[].ad": "düz metin ya da dil sözlüğü (zorunlu)",
+          "bankalar[].renk": "isteğe bağlı vurgu rengi (#hex · var(--x) · rgb/hsl/color-mix)",
+          "bankalar[].oranlar": "{ taksit sayısı: vade farkı % } — 0 = faizsiz; listede olmayan taksit basılmaz",
+          "taksitler": "virgüllü taksit sayıları (1–36)",
+          "minTaksit": "taksit başına en düşük tutar (0 = sınır yok)",
+          "para": "para birimi simgesi"
+        }
+      },
+      "id": "cwtp2e",
+      "path": "eticaret-taksit-tablosu",
+      "local": "body",
+      "index": 44
+    },
+    {
+      "name": "Teknik Özellik Tablosu (Sanayi)",
+      "description": "Sanayi ürün sayfası için teknik özellik tablosu: mobilde yatay kaydırma + yapışkan ilk sütun, TSV olarak panoya kopyalama, yazdırma, isteğe bağlı sütun başlığına tıklayınca sıralama (sortable) ve belge ikonlu indirme bağlantıları (katalog, CE/ISO, çizim). Tablo sunucuda üç dilde çizilir; sayılar tr-TR ayraçlı ve <bdi dir=ltr> içindedir.",
+      "version": "1.0.0",
+      "icon": "table_chart",
+      "category": "page-list",
+      "desing": {
+        "max": "1100px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "sortable": false,
+        "stickyFirst": true,
+        "showCopy": false,
+        "showPrint": false,
+        "title": {
+          "tr": "Ürün özellikleri",
+          "en": "Product details",
+          "ar": "تفاصيل المنتج"
+        },
+        "tableLabel": {
+          "tr": "Ürün özellik tablosu",
+          "en": "Product detail table",
+          "ar": "جدول تفاصيل المنتج"
+        },
+        "copyLabel": {
+          "tr": "Tabloyu kopyala",
+          "en": "Copy table",
+          "ar": "انسخ الجدول"
+        },
+        "copiedLabel": {
+          "tr": "Tablo panoya kopyalandı.",
+          "en": "Table copied to clipboard.",
+          "ar": "تم نسخ الجدول إلى الحافظة."
+        },
+        "copyFailLabel": {
+          "tr": "Kopyalanamadı; tabloyu elle seçip kopyalayın.",
+          "en": "Could not copy; please select and copy the table manually.",
+          "ar": "تعذّر النسخ؛ يُرجى تحديد الجدول ونسخه يدويًا."
+        },
+        "printLabel": {
+          "tr": "Yazdır",
+          "en": "Print",
+          "ar": "طباعة"
+        },
+        "sortHint": {
+          "tr": "Sıralamak için sütun başlığına tıklayın.",
+          "en": "Click a column header to sort.",
+          "ar": "انقر على عنوان العمود للترتيب."
+        },
+        "sortedAsc": {
+          "tr": "{col} sütununa göre artan sıralandı.",
+          "en": "Sorted by {col}, ascending.",
+          "ar": "تم الترتيب تصاعديًا حسب العمود {col}."
+        },
+        "sortedDesc": {
+          "tr": "{col} sütununa göre azalan sıralandı.",
+          "en": "Sorted by {col}, descending.",
+          "ar": "تم الترتيب تنازليًا حسب العمود {col}."
+        },
+        "sortBy": {
+          "tr": "Sırala: {col}",
+          "en": "Sort by {col}",
+          "ar": "رتّب حسب {col}"
+        },
+        "downloadsTitle": {
+          "tr": "Belgeler ve indirmeler",
+          "en": "Documents and downloads",
+          "ar": "المستندات والتنزيلات"
+        },
+        "emptyText": {
+          "tr": "Teknik özellik verisi bulunmuyor.",
+          "en": "No technical specification data available.",
+          "ar": "لا تتوفر بيانات للمواصفات الفنية."
+        }
+      },
+      "data": {
+        "columns": [
+          {
+            "key": "ozellik",
+            "label": {
+              "tr": "Özellik",
+              "en": "Feature",
+              "ar": "الخاصية"
+            }
+          },
+          {
+            "key": "deger",
+            "label": {
+              "tr": "Değer",
+              "en": "Value",
+              "ar": "القيمة"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "ozellik": {
+              "tr": "Ayar",
+              "en": "Karat",
+              "ar": "العيار"
+            },
+            "deger": {
+              "tr": "24 ayar (995)",
+              "en": "24K (995)",
+              "ar": "عيار 24 (995)"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "Ağırlık",
+              "en": "Weight",
+              "ar": "الوزن"
+            },
+            "deger": {
+              "tr": "1 gr",
+              "en": "1 g",
+              "ar": "1 غ"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "İşçilik",
+              "en": "Making charge",
+              "ar": "المصنعية"
+            },
+            "deger": {
+              "tr": "20 milyem",
+              "en": "20 per mille",
+              "ar": "20 ميليم"
+            }
+          }
+        ],
+        "downloads": []
+      },
+      "tags": [
+        "sanayi",
+        "teknik",
+        "tablo",
+        "industrial",
+        "specifications",
+        "rtl"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "ajm947",
+      "path": "teknik-tablo",
+      "local": "body",
+      "index": 45
+    },
+    {
+      "name": "Teknik Özellik Tablosu (Sanayi)",
+      "description": "Sanayi ürün sayfası için teknik özellik tablosu: mobilde yatay kaydırma + yapışkan ilk sütun, TSV olarak panoya kopyalama, yazdırma, isteğe bağlı sütun başlığına tıklayınca sıralama (sortable) ve belge ikonlu indirme bağlantıları (katalog, CE/ISO, çizim). Tablo sunucuda üç dilde çizilir; sayılar tr-TR ayraçlı ve <bdi dir=ltr> içindedir.",
+      "version": "1.0.0",
+      "icon": "table_chart",
+      "category": "page-list",
+      "desing": {
+        "max": "1100px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "sortable": false,
+        "stickyFirst": true,
+        "showCopy": false,
+        "showPrint": false,
+        "title": {
+          "tr": "Ürün özellikleri",
+          "en": "Product details",
+          "ar": "تفاصيل المنتج"
+        },
+        "tableLabel": {
+          "tr": "Ürün özellik tablosu",
+          "en": "Product detail table",
+          "ar": "جدول تفاصيل المنتج"
+        },
+        "copyLabel": {
+          "tr": "Tabloyu kopyala",
+          "en": "Copy table",
+          "ar": "انسخ الجدول"
+        },
+        "copiedLabel": {
+          "tr": "Tablo panoya kopyalandı.",
+          "en": "Table copied to clipboard.",
+          "ar": "تم نسخ الجدول إلى الحافظة."
+        },
+        "copyFailLabel": {
+          "tr": "Kopyalanamadı; tabloyu elle seçip kopyalayın.",
+          "en": "Could not copy; please select and copy the table manually.",
+          "ar": "تعذّر النسخ؛ يُرجى تحديد الجدول ونسخه يدويًا."
+        },
+        "printLabel": {
+          "tr": "Yazdır",
+          "en": "Print",
+          "ar": "طباعة"
+        },
+        "sortHint": {
+          "tr": "Sıralamak için sütun başlığına tıklayın.",
+          "en": "Click a column header to sort.",
+          "ar": "انقر على عنوان العمود للترتيب."
+        },
+        "sortedAsc": {
+          "tr": "{col} sütununa göre artan sıralandı.",
+          "en": "Sorted by {col}, ascending.",
+          "ar": "تم الترتيب تصاعديًا حسب العمود {col}."
+        },
+        "sortedDesc": {
+          "tr": "{col} sütununa göre azalan sıralandı.",
+          "en": "Sorted by {col}, descending.",
+          "ar": "تم الترتيب تنازليًا حسب العمود {col}."
+        },
+        "sortBy": {
+          "tr": "Sırala: {col}",
+          "en": "Sort by {col}",
+          "ar": "رتّب حسب {col}"
+        },
+        "downloadsTitle": {
+          "tr": "Belgeler ve indirmeler",
+          "en": "Documents and downloads",
+          "ar": "المستندات والتنزيلات"
+        },
+        "emptyText": {
+          "tr": "Teknik özellik verisi bulunmuyor.",
+          "en": "No technical specification data available.",
+          "ar": "لا تتوفر بيانات للمواصفات الفنية."
+        }
+      },
+      "data": {
+        "columns": [
+          {
+            "key": "ozellik",
+            "label": {
+              "tr": "Özellik",
+              "en": "Feature",
+              "ar": "الخاصية"
+            }
+          },
+          {
+            "key": "deger",
+            "label": {
+              "tr": "Değer",
+              "en": "Value",
+              "ar": "القيمة"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "ozellik": {
+              "tr": "Ayar",
+              "en": "Karat",
+              "ar": "العيار"
+            },
+            "deger": {
+              "tr": "24 ayar (995)",
+              "en": "24K (995)",
+              "ar": "عيار 24 (995)"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "Ağırlık",
+              "en": "Weight",
+              "ar": "الوزن"
+            },
+            "deger": {
+              "tr": "5 gr",
+              "en": "5 g",
+              "ar": "5 غ"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "İşçilik",
+              "en": "Making charge",
+              "ar": "المصنعية"
+            },
+            "deger": {
+              "tr": "15 milyem",
+              "en": "15 per mille",
+              "ar": "15 ميليم"
+            }
+          }
+        ],
+        "downloads": []
+      },
+      "tags": [
+        "sanayi",
+        "teknik",
+        "tablo",
+        "industrial",
+        "specifications",
+        "rtl"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "jw3y6i",
+      "path": "teknik-tablo",
+      "local": "body",
+      "index": 46
+    },
+    {
+      "name": "Teknik Özellik Tablosu (Sanayi)",
+      "description": "Sanayi ürün sayfası için teknik özellik tablosu: mobilde yatay kaydırma + yapışkan ilk sütun, TSV olarak panoya kopyalama, yazdırma, isteğe bağlı sütun başlığına tıklayınca sıralama (sortable) ve belge ikonlu indirme bağlantıları (katalog, CE/ISO, çizim). Tablo sunucuda üç dilde çizilir; sayılar tr-TR ayraçlı ve <bdi dir=ltr> içindedir.",
+      "version": "1.0.0",
+      "icon": "table_chart",
+      "category": "page-list",
+      "desing": {
+        "max": "1100px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "sortable": false,
+        "stickyFirst": true,
+        "showCopy": false,
+        "showPrint": false,
+        "title": {
+          "tr": "Ürün özellikleri",
+          "en": "Product details",
+          "ar": "تفاصيل المنتج"
+        },
+        "tableLabel": {
+          "tr": "Ürün özellik tablosu",
+          "en": "Product detail table",
+          "ar": "جدول تفاصيل المنتج"
+        },
+        "copyLabel": {
+          "tr": "Tabloyu kopyala",
+          "en": "Copy table",
+          "ar": "انسخ الجدول"
+        },
+        "copiedLabel": {
+          "tr": "Tablo panoya kopyalandı.",
+          "en": "Table copied to clipboard.",
+          "ar": "تم نسخ الجدول إلى الحافظة."
+        },
+        "copyFailLabel": {
+          "tr": "Kopyalanamadı; tabloyu elle seçip kopyalayın.",
+          "en": "Could not copy; please select and copy the table manually.",
+          "ar": "تعذّر النسخ؛ يُرجى تحديد الجدول ونسخه يدويًا."
+        },
+        "printLabel": {
+          "tr": "Yazdır",
+          "en": "Print",
+          "ar": "طباعة"
+        },
+        "sortHint": {
+          "tr": "Sıralamak için sütun başlığına tıklayın.",
+          "en": "Click a column header to sort.",
+          "ar": "انقر على عنوان العمود للترتيب."
+        },
+        "sortedAsc": {
+          "tr": "{col} sütununa göre artan sıralandı.",
+          "en": "Sorted by {col}, ascending.",
+          "ar": "تم الترتيب تصاعديًا حسب العمود {col}."
+        },
+        "sortedDesc": {
+          "tr": "{col} sütununa göre azalan sıralandı.",
+          "en": "Sorted by {col}, descending.",
+          "ar": "تم الترتيب تنازليًا حسب العمود {col}."
+        },
+        "sortBy": {
+          "tr": "Sırala: {col}",
+          "en": "Sort by {col}",
+          "ar": "رتّب حسب {col}"
+        },
+        "downloadsTitle": {
+          "tr": "Belgeler ve indirmeler",
+          "en": "Documents and downloads",
+          "ar": "المستندات والتنزيلات"
+        },
+        "emptyText": {
+          "tr": "Teknik özellik verisi bulunmuyor.",
+          "en": "No technical specification data available.",
+          "ar": "لا تتوفر بيانات للمواصفات الفنية."
+        }
+      },
+      "data": {
+        "columns": [
+          {
+            "key": "ozellik",
+            "label": {
+              "tr": "Özellik",
+              "en": "Feature",
+              "ar": "الخاصية"
+            }
+          },
+          {
+            "key": "deger",
+            "label": {
+              "tr": "Değer",
+              "en": "Value",
+              "ar": "القيمة"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "ozellik": {
+              "tr": "Ayar",
+              "en": "Karat",
+              "ar": "العيار"
+            },
+            "deger": {
+              "tr": "24 ayar (995)",
+              "en": "24K (995)",
+              "ar": "عيار 24 (995)"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "Ağırlık",
+              "en": "Weight",
+              "ar": "الوزن"
+            },
+            "deger": {
+              "tr": "10 gr",
+              "en": "10 g",
+              "ar": "10 غ"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "İşçilik",
+              "en": "Making charge",
+              "ar": "المصنعية"
+            },
+            "deger": {
+              "tr": "12 milyem",
+              "en": "12 per mille",
+              "ar": "12 ميليم"
+            }
+          }
+        ],
+        "downloads": []
+      },
+      "tags": [
+        "sanayi",
+        "teknik",
+        "tablo",
+        "industrial",
+        "specifications",
+        "rtl"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "gu033e",
+      "path": "teknik-tablo",
+      "local": "body",
+      "index": 47
+    },
+    {
+      "name": "Teknik Özellik Tablosu (Sanayi)",
+      "description": "Sanayi ürün sayfası için teknik özellik tablosu: mobilde yatay kaydırma + yapışkan ilk sütun, TSV olarak panoya kopyalama, yazdırma, isteğe bağlı sütun başlığına tıklayınca sıralama (sortable) ve belge ikonlu indirme bağlantıları (katalog, CE/ISO, çizim). Tablo sunucuda üç dilde çizilir; sayılar tr-TR ayraçlı ve <bdi dir=ltr> içindedir.",
+      "version": "1.0.0",
+      "icon": "table_chart",
+      "category": "page-list",
+      "desing": {
+        "max": "1100px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "sortable": false,
+        "stickyFirst": true,
+        "showCopy": false,
+        "showPrint": false,
+        "title": {
+          "tr": "Ürün özellikleri",
+          "en": "Product details",
+          "ar": "تفاصيل المنتج"
+        },
+        "tableLabel": {
+          "tr": "Ürün özellik tablosu",
+          "en": "Product detail table",
+          "ar": "جدول تفاصيل المنتج"
+        },
+        "copyLabel": {
+          "tr": "Tabloyu kopyala",
+          "en": "Copy table",
+          "ar": "انسخ الجدول"
+        },
+        "copiedLabel": {
+          "tr": "Tablo panoya kopyalandı.",
+          "en": "Table copied to clipboard.",
+          "ar": "تم نسخ الجدول إلى الحافظة."
+        },
+        "copyFailLabel": {
+          "tr": "Kopyalanamadı; tabloyu elle seçip kopyalayın.",
+          "en": "Could not copy; please select and copy the table manually.",
+          "ar": "تعذّر النسخ؛ يُرجى تحديد الجدول ونسخه يدويًا."
+        },
+        "printLabel": {
+          "tr": "Yazdır",
+          "en": "Print",
+          "ar": "طباعة"
+        },
+        "sortHint": {
+          "tr": "Sıralamak için sütun başlığına tıklayın.",
+          "en": "Click a column header to sort.",
+          "ar": "انقر على عنوان العمود للترتيب."
+        },
+        "sortedAsc": {
+          "tr": "{col} sütununa göre artan sıralandı.",
+          "en": "Sorted by {col}, ascending.",
+          "ar": "تم الترتيب تصاعديًا حسب العمود {col}."
+        },
+        "sortedDesc": {
+          "tr": "{col} sütununa göre azalan sıralandı.",
+          "en": "Sorted by {col}, descending.",
+          "ar": "تم الترتيب تنازليًا حسب العمود {col}."
+        },
+        "sortBy": {
+          "tr": "Sırala: {col}",
+          "en": "Sort by {col}",
+          "ar": "رتّب حسب {col}"
+        },
+        "downloadsTitle": {
+          "tr": "Belgeler ve indirmeler",
+          "en": "Documents and downloads",
+          "ar": "المستندات والتنزيلات"
+        },
+        "emptyText": {
+          "tr": "Teknik özellik verisi bulunmuyor.",
+          "en": "No technical specification data available.",
+          "ar": "لا تتوفر بيانات للمواصفات الفنية."
+        }
+      },
+      "data": {
+        "columns": [
+          {
+            "key": "ozellik",
+            "label": {
+              "tr": "Özellik",
+              "en": "Feature",
+              "ar": "الخاصية"
+            }
+          },
+          {
+            "key": "deger",
+            "label": {
+              "tr": "Değer",
+              "en": "Value",
+              "ar": "القيمة"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "ozellik": {
+              "tr": "Ayar",
+              "en": "Karat",
+              "ar": "العيار"
+            },
+            "deger": {
+              "tr": "22 ayar (916)",
+              "en": "22K (916)",
+              "ar": "عيار 22 (916)"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "Ağırlık",
+              "en": "Weight",
+              "ar": "الوزن"
+            },
+            "deger": {
+              "tr": "1,75 gr",
+              "en": "1.75 g",
+              "ar": "1.75 غ"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "İşçilik",
+              "en": "Making charge",
+              "ar": "المصنعية"
+            },
+            "deger": {
+              "tr": "30 milyem",
+              "en": "30 per mille",
+              "ar": "30 ميليم"
+            }
+          }
+        ],
+        "downloads": []
+      },
+      "tags": [
+        "sanayi",
+        "teknik",
+        "tablo",
+        "industrial",
+        "specifications",
+        "rtl"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "r2dxmk",
+      "path": "teknik-tablo",
+      "local": "body",
+      "index": 48
+    },
+    {
+      "name": "Teknik Özellik Tablosu (Sanayi)",
+      "description": "Sanayi ürün sayfası için teknik özellik tablosu: mobilde yatay kaydırma + yapışkan ilk sütun, TSV olarak panoya kopyalama, yazdırma, isteğe bağlı sütun başlığına tıklayınca sıralama (sortable) ve belge ikonlu indirme bağlantıları (katalog, CE/ISO, çizim). Tablo sunucuda üç dilde çizilir; sayılar tr-TR ayraçlı ve <bdi dir=ltr> içindedir.",
+      "version": "1.0.0",
+      "icon": "table_chart",
+      "category": "page-list",
+      "desing": {
+        "max": "1100px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "sortable": false,
+        "stickyFirst": true,
+        "showCopy": false,
+        "showPrint": false,
+        "title": {
+          "tr": "Ürün özellikleri",
+          "en": "Product details",
+          "ar": "تفاصيل المنتج"
+        },
+        "tableLabel": {
+          "tr": "Ürün özellik tablosu",
+          "en": "Product detail table",
+          "ar": "جدول تفاصيل المنتج"
+        },
+        "copyLabel": {
+          "tr": "Tabloyu kopyala",
+          "en": "Copy table",
+          "ar": "انسخ الجدول"
+        },
+        "copiedLabel": {
+          "tr": "Tablo panoya kopyalandı.",
+          "en": "Table copied to clipboard.",
+          "ar": "تم نسخ الجدول إلى الحافظة."
+        },
+        "copyFailLabel": {
+          "tr": "Kopyalanamadı; tabloyu elle seçip kopyalayın.",
+          "en": "Could not copy; please select and copy the table manually.",
+          "ar": "تعذّر النسخ؛ يُرجى تحديد الجدول ونسخه يدويًا."
+        },
+        "printLabel": {
+          "tr": "Yazdır",
+          "en": "Print",
+          "ar": "طباعة"
+        },
+        "sortHint": {
+          "tr": "Sıralamak için sütun başlığına tıklayın.",
+          "en": "Click a column header to sort.",
+          "ar": "انقر على عنوان العمود للترتيب."
+        },
+        "sortedAsc": {
+          "tr": "{col} sütununa göre artan sıralandı.",
+          "en": "Sorted by {col}, ascending.",
+          "ar": "تم الترتيب تصاعديًا حسب العمود {col}."
+        },
+        "sortedDesc": {
+          "tr": "{col} sütununa göre azalan sıralandı.",
+          "en": "Sorted by {col}, descending.",
+          "ar": "تم الترتيب تنازليًا حسب العمود {col}."
+        },
+        "sortBy": {
+          "tr": "Sırala: {col}",
+          "en": "Sort by {col}",
+          "ar": "رتّب حسب {col}"
+        },
+        "downloadsTitle": {
+          "tr": "Belgeler ve indirmeler",
+          "en": "Documents and downloads",
+          "ar": "المستندات والتنزيلات"
+        },
+        "emptyText": {
+          "tr": "Teknik özellik verisi bulunmuyor.",
+          "en": "No technical specification data available.",
+          "ar": "لا تتوفر بيانات للمواصفات الفنية."
+        }
+      },
+      "data": {
+        "columns": [
+          {
+            "key": "ozellik",
+            "label": {
+              "tr": "Özellik",
+              "en": "Feature",
+              "ar": "الخاصية"
+            }
+          },
+          {
+            "key": "deger",
+            "label": {
+              "tr": "Değer",
+              "en": "Value",
+              "ar": "القيمة"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "ozellik": {
+              "tr": "Ayar",
+              "en": "Karat",
+              "ar": "العيار"
+            },
+            "deger": {
+              "tr": "22 ayar (916)",
+              "en": "22K (916)",
+              "ar": "عيار 22 (916)"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "Ağırlık",
+              "en": "Weight",
+              "ar": "الوزن"
+            },
+            "deger": {
+              "tr": "3,5 gr",
+              "en": "3.5 g",
+              "ar": "3.5 غ"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "İşçilik",
+              "en": "Making charge",
+              "ar": "المصنعية"
+            },
+            "deger": {
+              "tr": "30 milyem",
+              "en": "30 per mille",
+              "ar": "30 ميليم"
+            }
+          }
+        ],
+        "downloads": []
+      },
+      "tags": [
+        "sanayi",
+        "teknik",
+        "tablo",
+        "industrial",
+        "specifications",
+        "rtl"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "4qkup8",
+      "path": "teknik-tablo",
+      "local": "body",
+      "index": 49
+    },
+    {
+      "name": "Teknik Özellik Tablosu (Sanayi)",
+      "description": "Sanayi ürün sayfası için teknik özellik tablosu: mobilde yatay kaydırma + yapışkan ilk sütun, TSV olarak panoya kopyalama, yazdırma, isteğe bağlı sütun başlığına tıklayınca sıralama (sortable) ve belge ikonlu indirme bağlantıları (katalog, CE/ISO, çizim). Tablo sunucuda üç dilde çizilir; sayılar tr-TR ayraçlı ve <bdi dir=ltr> içindedir.",
+      "version": "1.0.0",
+      "icon": "table_chart",
+      "category": "page-list",
+      "desing": {
+        "max": "1100px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "sortable": false,
+        "stickyFirst": true,
+        "showCopy": false,
+        "showPrint": false,
+        "title": {
+          "tr": "Ürün özellikleri",
+          "en": "Product details",
+          "ar": "تفاصيل المنتج"
+        },
+        "tableLabel": {
+          "tr": "Ürün özellik tablosu",
+          "en": "Product detail table",
+          "ar": "جدول تفاصيل المنتج"
+        },
+        "copyLabel": {
+          "tr": "Tabloyu kopyala",
+          "en": "Copy table",
+          "ar": "انسخ الجدول"
+        },
+        "copiedLabel": {
+          "tr": "Tablo panoya kopyalandı.",
+          "en": "Table copied to clipboard.",
+          "ar": "تم نسخ الجدول إلى الحافظة."
+        },
+        "copyFailLabel": {
+          "tr": "Kopyalanamadı; tabloyu elle seçip kopyalayın.",
+          "en": "Could not copy; please select and copy the table manually.",
+          "ar": "تعذّر النسخ؛ يُرجى تحديد الجدول ونسخه يدويًا."
+        },
+        "printLabel": {
+          "tr": "Yazdır",
+          "en": "Print",
+          "ar": "طباعة"
+        },
+        "sortHint": {
+          "tr": "Sıralamak için sütun başlığına tıklayın.",
+          "en": "Click a column header to sort.",
+          "ar": "انقر على عنوان العمود للترتيب."
+        },
+        "sortedAsc": {
+          "tr": "{col} sütununa göre artan sıralandı.",
+          "en": "Sorted by {col}, ascending.",
+          "ar": "تم الترتيب تصاعديًا حسب العمود {col}."
+        },
+        "sortedDesc": {
+          "tr": "{col} sütununa göre azalan sıralandı.",
+          "en": "Sorted by {col}, descending.",
+          "ar": "تم الترتيب تنازليًا حسب العمود {col}."
+        },
+        "sortBy": {
+          "tr": "Sırala: {col}",
+          "en": "Sort by {col}",
+          "ar": "رتّب حسب {col}"
+        },
+        "downloadsTitle": {
+          "tr": "Belgeler ve indirmeler",
+          "en": "Documents and downloads",
+          "ar": "المستندات والتنزيلات"
+        },
+        "emptyText": {
+          "tr": "Teknik özellik verisi bulunmuyor.",
+          "en": "No technical specification data available.",
+          "ar": "لا تتوفر بيانات للمواصفات الفنية."
+        }
+      },
+      "data": {
+        "columns": [
+          {
+            "key": "ozellik",
+            "label": {
+              "tr": "Özellik",
+              "en": "Feature",
+              "ar": "الخاصية"
+            }
+          },
+          {
+            "key": "deger",
+            "label": {
+              "tr": "Değer",
+              "en": "Value",
+              "ar": "القيمة"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "ozellik": {
+              "tr": "Ayar",
+              "en": "Karat",
+              "ar": "العيار"
+            },
+            "deger": {
+              "tr": "22 ayar (916)",
+              "en": "22K (916)",
+              "ar": "عيار 22 (916)"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "Ağırlık",
+              "en": "Weight",
+              "ar": "الوزن"
+            },
+            "deger": {
+              "tr": "7,016 gr",
+              "en": "7.016 g",
+              "ar": "7.016 غ"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "İşçilik",
+              "en": "Making charge",
+              "ar": "المصنعية"
+            },
+            "deger": {
+              "tr": "30 milyem",
+              "en": "30 per mille",
+              "ar": "30 ميليم"
+            }
+          }
+        ],
+        "downloads": []
+      },
+      "tags": [
+        "sanayi",
+        "teknik",
+        "tablo",
+        "industrial",
+        "specifications",
+        "rtl"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "p2onl8",
+      "path": "teknik-tablo",
+      "local": "body",
+      "index": 50
+    },
+    {
+      "name": "Teknik Özellik Tablosu (Sanayi)",
+      "description": "Sanayi ürün sayfası için teknik özellik tablosu: mobilde yatay kaydırma + yapışkan ilk sütun, TSV olarak panoya kopyalama, yazdırma, isteğe bağlı sütun başlığına tıklayınca sıralama (sortable) ve belge ikonlu indirme bağlantıları (katalog, CE/ISO, çizim). Tablo sunucuda üç dilde çizilir; sayılar tr-TR ayraçlı ve <bdi dir=ltr> içindedir.",
+      "version": "1.0.0",
+      "icon": "table_chart",
+      "category": "page-list",
+      "desing": {
+        "max": "1100px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "sortable": false,
+        "stickyFirst": true,
+        "showCopy": false,
+        "showPrint": false,
+        "title": {
+          "tr": "Ürün özellikleri",
+          "en": "Product details",
+          "ar": "تفاصيل المنتج"
+        },
+        "tableLabel": {
+          "tr": "Ürün özellik tablosu",
+          "en": "Product detail table",
+          "ar": "جدول تفاصيل المنتج"
+        },
+        "copyLabel": {
+          "tr": "Tabloyu kopyala",
+          "en": "Copy table",
+          "ar": "انسخ الجدول"
+        },
+        "copiedLabel": {
+          "tr": "Tablo panoya kopyalandı.",
+          "en": "Table copied to clipboard.",
+          "ar": "تم نسخ الجدول إلى الحافظة."
+        },
+        "copyFailLabel": {
+          "tr": "Kopyalanamadı; tabloyu elle seçip kopyalayın.",
+          "en": "Could not copy; please select and copy the table manually.",
+          "ar": "تعذّر النسخ؛ يُرجى تحديد الجدول ونسخه يدويًا."
+        },
+        "printLabel": {
+          "tr": "Yazdır",
+          "en": "Print",
+          "ar": "طباعة"
+        },
+        "sortHint": {
+          "tr": "Sıralamak için sütun başlığına tıklayın.",
+          "en": "Click a column header to sort.",
+          "ar": "انقر على عنوان العمود للترتيب."
+        },
+        "sortedAsc": {
+          "tr": "{col} sütununa göre artan sıralandı.",
+          "en": "Sorted by {col}, ascending.",
+          "ar": "تم الترتيب تصاعديًا حسب العمود {col}."
+        },
+        "sortedDesc": {
+          "tr": "{col} sütununa göre azalan sıralandı.",
+          "en": "Sorted by {col}, descending.",
+          "ar": "تم الترتيب تنازليًا حسب العمود {col}."
+        },
+        "sortBy": {
+          "tr": "Sırala: {col}",
+          "en": "Sort by {col}",
+          "ar": "رتّب حسب {col}"
+        },
+        "downloadsTitle": {
+          "tr": "Belgeler ve indirmeler",
+          "en": "Documents and downloads",
+          "ar": "المستندات والتنزيلات"
+        },
+        "emptyText": {
+          "tr": "Teknik özellik verisi bulunmuyor.",
+          "en": "No technical specification data available.",
+          "ar": "لا تتوفر بيانات للمواصفات الفنية."
+        }
+      },
+      "data": {
+        "columns": [
+          {
+            "key": "ozellik",
+            "label": {
+              "tr": "Özellik",
+              "en": "Feature",
+              "ar": "الخاصية"
+            }
+          },
+          {
+            "key": "deger",
+            "label": {
+              "tr": "Değer",
+              "en": "Value",
+              "ar": "القيمة"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "ozellik": {
+              "tr": "Ayar",
+              "en": "Karat",
+              "ar": "العيار"
+            },
+            "deger": {
+              "tr": "22 ayar (916)",
+              "en": "22K (916)",
+              "ar": "عيار 22 (916)"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "Ağırlık",
+              "en": "Weight",
+              "ar": "الوزن"
+            },
+            "deger": {
+              "tr": "7,216 gr",
+              "en": "7.216 g",
+              "ar": "7.216 غ"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "İşçilik",
+              "en": "Making charge",
+              "ar": "المصنعية"
+            },
+            "deger": {
+              "tr": "20 milyem",
+              "en": "20 per mille",
+              "ar": "20 ميليم"
+            }
+          }
+        ],
+        "downloads": []
+      },
+      "tags": [
+        "sanayi",
+        "teknik",
+        "tablo",
+        "industrial",
+        "specifications",
+        "rtl"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "krllgy",
+      "path": "teknik-tablo",
+      "local": "body",
+      "index": 51
+    },
+    {
+      "name": "Teknik Özellik Tablosu (Sanayi)",
+      "description": "Sanayi ürün sayfası için teknik özellik tablosu: mobilde yatay kaydırma + yapışkan ilk sütun, TSV olarak panoya kopyalama, yazdırma, isteğe bağlı sütun başlığına tıklayınca sıralama (sortable) ve belge ikonlu indirme bağlantıları (katalog, CE/ISO, çizim). Tablo sunucuda üç dilde çizilir; sayılar tr-TR ayraçlı ve <bdi dir=ltr> içindedir.",
+      "version": "1.0.0",
+      "icon": "table_chart",
+      "category": "page-list",
+      "desing": {
+        "max": "1100px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "sortable": false,
+        "stickyFirst": true,
+        "showCopy": false,
+        "showPrint": false,
+        "title": {
+          "tr": "Ürün özellikleri",
+          "en": "Product details",
+          "ar": "تفاصيل المنتج"
+        },
+        "tableLabel": {
+          "tr": "Ürün özellik tablosu",
+          "en": "Product detail table",
+          "ar": "جدول تفاصيل المنتج"
+        },
+        "copyLabel": {
+          "tr": "Tabloyu kopyala",
+          "en": "Copy table",
+          "ar": "انسخ الجدول"
+        },
+        "copiedLabel": {
+          "tr": "Tablo panoya kopyalandı.",
+          "en": "Table copied to clipboard.",
+          "ar": "تم نسخ الجدول إلى الحافظة."
+        },
+        "copyFailLabel": {
+          "tr": "Kopyalanamadı; tabloyu elle seçip kopyalayın.",
+          "en": "Could not copy; please select and copy the table manually.",
+          "ar": "تعذّر النسخ؛ يُرجى تحديد الجدول ونسخه يدويًا."
+        },
+        "printLabel": {
+          "tr": "Yazdır",
+          "en": "Print",
+          "ar": "طباعة"
+        },
+        "sortHint": {
+          "tr": "Sıralamak için sütun başlığına tıklayın.",
+          "en": "Click a column header to sort.",
+          "ar": "انقر على عنوان العمود للترتيب."
+        },
+        "sortedAsc": {
+          "tr": "{col} sütununa göre artan sıralandı.",
+          "en": "Sorted by {col}, ascending.",
+          "ar": "تم الترتيب تصاعديًا حسب العمود {col}."
+        },
+        "sortedDesc": {
+          "tr": "{col} sütununa göre azalan sıralandı.",
+          "en": "Sorted by {col}, descending.",
+          "ar": "تم الترتيب تنازليًا حسب العمود {col}."
+        },
+        "sortBy": {
+          "tr": "Sırala: {col}",
+          "en": "Sort by {col}",
+          "ar": "رتّب حسب {col}"
+        },
+        "downloadsTitle": {
+          "tr": "Belgeler ve indirmeler",
+          "en": "Documents and downloads",
+          "ar": "المستندات والتنزيلات"
+        },
+        "emptyText": {
+          "tr": "Teknik özellik verisi bulunmuyor.",
+          "en": "No technical specification data available.",
+          "ar": "لا تتوفر بيانات للمواصفات الفنية."
+        }
+      },
+      "data": {
+        "columns": [
+          {
+            "key": "ozellik",
+            "label": {
+              "tr": "Özellik",
+              "en": "Feature",
+              "ar": "الخاصية"
+            }
+          },
+          {
+            "key": "deger",
+            "label": {
+              "tr": "Değer",
+              "en": "Value",
+              "ar": "القيمة"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "ozellik": {
+              "tr": "Ayar",
+              "en": "Karat",
+              "ar": "العيار"
+            },
+            "deger": {
+              "tr": "22 ayar (916)",
+              "en": "22K (916)",
+              "ar": "عيار 22 (916)"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "Ağırlık",
+              "en": "Weight",
+              "ar": "الوزن"
+            },
+            "deger": {
+              "tr": "7,216 gr",
+              "en": "7.216 g",
+              "ar": "7.216 غ"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "İşçilik",
+              "en": "Making charge",
+              "ar": "المصنعية"
+            },
+            "deger": {
+              "tr": "25 milyem",
+              "en": "25 per mille",
+              "ar": "25 ميليم"
+            }
+          }
+        ],
+        "downloads": []
+      },
+      "tags": [
+        "sanayi",
+        "teknik",
+        "tablo",
+        "industrial",
+        "specifications",
+        "rtl"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "kl8mx4",
+      "path": "teknik-tablo",
+      "local": "body",
+      "index": 52
+    },
+    {
+      "name": "Teknik Özellik Tablosu (Sanayi)",
+      "description": "Sanayi ürün sayfası için teknik özellik tablosu: mobilde yatay kaydırma + yapışkan ilk sütun, TSV olarak panoya kopyalama, yazdırma, isteğe bağlı sütun başlığına tıklayınca sıralama (sortable) ve belge ikonlu indirme bağlantıları (katalog, CE/ISO, çizim). Tablo sunucuda üç dilde çizilir; sayılar tr-TR ayraçlı ve <bdi dir=ltr> içindedir.",
+      "version": "1.0.0",
+      "icon": "table_chart",
+      "category": "page-list",
+      "desing": {
+        "max": "1100px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "sortable": false,
+        "stickyFirst": true,
+        "showCopy": false,
+        "showPrint": false,
+        "title": {
+          "tr": "Ürün özellikleri",
+          "en": "Product details",
+          "ar": "تفاصيل المنتج"
+        },
+        "tableLabel": {
+          "tr": "Ürün özellik tablosu",
+          "en": "Product detail table",
+          "ar": "جدول تفاصيل المنتج"
+        },
+        "copyLabel": {
+          "tr": "Tabloyu kopyala",
+          "en": "Copy table",
+          "ar": "انسخ الجدول"
+        },
+        "copiedLabel": {
+          "tr": "Tablo panoya kopyalandı.",
+          "en": "Table copied to clipboard.",
+          "ar": "تم نسخ الجدول إلى الحافظة."
+        },
+        "copyFailLabel": {
+          "tr": "Kopyalanamadı; tabloyu elle seçip kopyalayın.",
+          "en": "Could not copy; please select and copy the table manually.",
+          "ar": "تعذّر النسخ؛ يُرجى تحديد الجدول ونسخه يدويًا."
+        },
+        "printLabel": {
+          "tr": "Yazdır",
+          "en": "Print",
+          "ar": "طباعة"
+        },
+        "sortHint": {
+          "tr": "Sıralamak için sütun başlığına tıklayın.",
+          "en": "Click a column header to sort.",
+          "ar": "انقر على عنوان العمود للترتيب."
+        },
+        "sortedAsc": {
+          "tr": "{col} sütununa göre artan sıralandı.",
+          "en": "Sorted by {col}, ascending.",
+          "ar": "تم الترتيب تصاعديًا حسب العمود {col}."
+        },
+        "sortedDesc": {
+          "tr": "{col} sütununa göre azalan sıralandı.",
+          "en": "Sorted by {col}, descending.",
+          "ar": "تم الترتيب تنازليًا حسب العمود {col}."
+        },
+        "sortBy": {
+          "tr": "Sırala: {col}",
+          "en": "Sort by {col}",
+          "ar": "رتّب حسب {col}"
+        },
+        "downloadsTitle": {
+          "tr": "Belgeler ve indirmeler",
+          "en": "Documents and downloads",
+          "ar": "المستندات والتنزيلات"
+        },
+        "emptyText": {
+          "tr": "Teknik özellik verisi bulunmuyor.",
+          "en": "No technical specification data available.",
+          "ar": "لا تتوفر بيانات للمواصفات الفنية."
+        }
+      },
+      "data": {
+        "columns": [
+          {
+            "key": "ozellik",
+            "label": {
+              "tr": "Özellik",
+              "en": "Feature",
+              "ar": "الخاصية"
+            }
+          },
+          {
+            "key": "deger",
+            "label": {
+              "tr": "Değer",
+              "en": "Value",
+              "ar": "القيمة"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "ozellik": {
+              "tr": "Ayar",
+              "en": "Karat",
+              "ar": "العيار"
+            },
+            "deger": {
+              "tr": "22 ayar (916)",
+              "en": "22K (916)",
+              "ar": "عيار 22 (916)"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "Ağırlık",
+              "en": "Weight",
+              "ar": "الوزن"
+            },
+            "deger": {
+              "tr": "7,216 gr",
+              "en": "7.216 g",
+              "ar": "7.216 غ"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "İşçilik",
+              "en": "Making charge",
+              "ar": "المصنعية"
+            },
+            "deger": {
+              "tr": "60 milyem",
+              "en": "60 per mille",
+              "ar": "60 ميليم"
+            }
+          }
+        ],
+        "downloads": []
+      },
+      "tags": [
+        "sanayi",
+        "teknik",
+        "tablo",
+        "industrial",
+        "specifications",
+        "rtl"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "d9uyjz",
+      "path": "teknik-tablo",
+      "local": "body",
+      "index": 53
+    },
+    {
+      "name": "Teknik Özellik Tablosu (Sanayi)",
+      "description": "Sanayi ürün sayfası için teknik özellik tablosu: mobilde yatay kaydırma + yapışkan ilk sütun, TSV olarak panoya kopyalama, yazdırma, isteğe bağlı sütun başlığına tıklayınca sıralama (sortable) ve belge ikonlu indirme bağlantıları (katalog, CE/ISO, çizim). Tablo sunucuda üç dilde çizilir; sayılar tr-TR ayraçlı ve <bdi dir=ltr> içindedir.",
+      "version": "1.0.0",
+      "icon": "table_chart",
+      "category": "page-list",
+      "desing": {
+        "max": "1100px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "sortable": false,
+        "stickyFirst": true,
+        "showCopy": false,
+        "showPrint": false,
+        "title": {
+          "tr": "Ürün özellikleri",
+          "en": "Product details",
+          "ar": "تفاصيل المنتج"
+        },
+        "tableLabel": {
+          "tr": "Ürün özellik tablosu",
+          "en": "Product detail table",
+          "ar": "جدول تفاصيل المنتج"
+        },
+        "copyLabel": {
+          "tr": "Tabloyu kopyala",
+          "en": "Copy table",
+          "ar": "انسخ الجدول"
+        },
+        "copiedLabel": {
+          "tr": "Tablo panoya kopyalandı.",
+          "en": "Table copied to clipboard.",
+          "ar": "تم نسخ الجدول إلى الحافظة."
+        },
+        "copyFailLabel": {
+          "tr": "Kopyalanamadı; tabloyu elle seçip kopyalayın.",
+          "en": "Could not copy; please select and copy the table manually.",
+          "ar": "تعذّر النسخ؛ يُرجى تحديد الجدول ونسخه يدويًا."
+        },
+        "printLabel": {
+          "tr": "Yazdır",
+          "en": "Print",
+          "ar": "طباعة"
+        },
+        "sortHint": {
+          "tr": "Sıralamak için sütun başlığına tıklayın.",
+          "en": "Click a column header to sort.",
+          "ar": "انقر على عنوان العمود للترتيب."
+        },
+        "sortedAsc": {
+          "tr": "{col} sütununa göre artan sıralandı.",
+          "en": "Sorted by {col}, ascending.",
+          "ar": "تم الترتيب تصاعديًا حسب العمود {col}."
+        },
+        "sortedDesc": {
+          "tr": "{col} sütununa göre azalan sıralandı.",
+          "en": "Sorted by {col}, descending.",
+          "ar": "تم الترتيب تنازليًا حسب العمود {col}."
+        },
+        "sortBy": {
+          "tr": "Sırala: {col}",
+          "en": "Sort by {col}",
+          "ar": "رتّب حسب {col}"
+        },
+        "downloadsTitle": {
+          "tr": "Belgeler ve indirmeler",
+          "en": "Documents and downloads",
+          "ar": "المستندات والتنزيلات"
+        },
+        "emptyText": {
+          "tr": "Teknik özellik verisi bulunmuyor.",
+          "en": "No technical specification data available.",
+          "ar": "لا تتوفر بيانات للمواصفات الفنية."
+        }
+      },
+      "data": {
+        "columns": [
+          {
+            "key": "ozellik",
+            "label": {
+              "tr": "Özellik",
+              "en": "Feature",
+              "ar": "الخاصية"
+            }
+          },
+          {
+            "key": "deger",
+            "label": {
+              "tr": "Değer",
+              "en": "Value",
+              "ar": "القيمة"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "ozellik": {
+              "tr": "Ayar",
+              "en": "Karat",
+              "ar": "العيار"
+            },
+            "deger": {
+              "tr": "22 ayar (916)",
+              "en": "22K (916)",
+              "ar": "عيار 22 (916)"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "Ağırlık",
+              "en": "Weight",
+              "ar": "الوزن"
+            },
+            "deger": {
+              "tr": "15 gr",
+              "en": "15 g",
+              "ar": "15 غ"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "İşçilik",
+              "en": "Making charge",
+              "ar": "المصنعية"
+            },
+            "deger": {
+              "tr": "25 milyem",
+              "en": "25 per mille",
+              "ar": "25 ميليم"
+            }
+          }
+        ],
+        "downloads": []
+      },
+      "tags": [
+        "sanayi",
+        "teknik",
+        "tablo",
+        "industrial",
+        "specifications",
+        "rtl"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "5xvt8i",
+      "path": "teknik-tablo",
+      "local": "body",
+      "index": 54
+    },
+    {
+      "name": "Teknik Özellik Tablosu (Sanayi)",
+      "description": "Sanayi ürün sayfası için teknik özellik tablosu: mobilde yatay kaydırma + yapışkan ilk sütun, TSV olarak panoya kopyalama, yazdırma, isteğe bağlı sütun başlığına tıklayınca sıralama (sortable) ve belge ikonlu indirme bağlantıları (katalog, CE/ISO, çizim). Tablo sunucuda üç dilde çizilir; sayılar tr-TR ayraçlı ve <bdi dir=ltr> içindedir.",
+      "version": "1.0.0",
+      "icon": "table_chart",
+      "category": "page-list",
+      "desing": {
+        "max": "1100px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "sortable": false,
+        "stickyFirst": true,
+        "showCopy": false,
+        "showPrint": false,
+        "title": {
+          "tr": "Ürün özellikleri",
+          "en": "Product details",
+          "ar": "تفاصيل المنتج"
+        },
+        "tableLabel": {
+          "tr": "Ürün özellik tablosu",
+          "en": "Product detail table",
+          "ar": "جدول تفاصيل المنتج"
+        },
+        "copyLabel": {
+          "tr": "Tabloyu kopyala",
+          "en": "Copy table",
+          "ar": "انسخ الجدول"
+        },
+        "copiedLabel": {
+          "tr": "Tablo panoya kopyalandı.",
+          "en": "Table copied to clipboard.",
+          "ar": "تم نسخ الجدول إلى الحافظة."
+        },
+        "copyFailLabel": {
+          "tr": "Kopyalanamadı; tabloyu elle seçip kopyalayın.",
+          "en": "Could not copy; please select and copy the table manually.",
+          "ar": "تعذّر النسخ؛ يُرجى تحديد الجدول ونسخه يدويًا."
+        },
+        "printLabel": {
+          "tr": "Yazdır",
+          "en": "Print",
+          "ar": "طباعة"
+        },
+        "sortHint": {
+          "tr": "Sıralamak için sütun başlığına tıklayın.",
+          "en": "Click a column header to sort.",
+          "ar": "انقر على عنوان العمود للترتيب."
+        },
+        "sortedAsc": {
+          "tr": "{col} sütununa göre artan sıralandı.",
+          "en": "Sorted by {col}, ascending.",
+          "ar": "تم الترتيب تصاعديًا حسب العمود {col}."
+        },
+        "sortedDesc": {
+          "tr": "{col} sütununa göre azalan sıralandı.",
+          "en": "Sorted by {col}, descending.",
+          "ar": "تم الترتيب تنازليًا حسب العمود {col}."
+        },
+        "sortBy": {
+          "tr": "Sırala: {col}",
+          "en": "Sort by {col}",
+          "ar": "رتّب حسب {col}"
+        },
+        "downloadsTitle": {
+          "tr": "Belgeler ve indirmeler",
+          "en": "Documents and downloads",
+          "ar": "المستندات والتنزيلات"
+        },
+        "emptyText": {
+          "tr": "Teknik özellik verisi bulunmuyor.",
+          "en": "No technical specification data available.",
+          "ar": "لا تتوفر بيانات للمواصفات الفنية."
+        }
+      },
+      "data": {
+        "columns": [
+          {
+            "key": "ozellik",
+            "label": {
+              "tr": "Özellik",
+              "en": "Feature",
+              "ar": "الخاصية"
+            }
+          },
+          {
+            "key": "deger",
+            "label": {
+              "tr": "Değer",
+              "en": "Value",
+              "ar": "القيمة"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "ozellik": {
+              "tr": "Ayar",
+              "en": "Karat",
+              "ar": "العيار"
+            },
+            "deger": {
+              "tr": "22 ayar (916)",
+              "en": "22K (916)",
+              "ar": "عيار 22 (916)"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "Ağırlık",
+              "en": "Weight",
+              "ar": "الوزن"
+            },
+            "deger": {
+              "tr": "20 gr",
+              "en": "20 g",
+              "ar": "20 غ"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "İşçilik",
+              "en": "Making charge",
+              "ar": "المصنعية"
+            },
+            "deger": {
+              "tr": "40 milyem",
+              "en": "40 per mille",
+              "ar": "40 ميليم"
+            }
+          }
+        ],
+        "downloads": []
+      },
+      "tags": [
+        "sanayi",
+        "teknik",
+        "tablo",
+        "industrial",
+        "specifications",
+        "rtl"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "ccvo5c",
+      "path": "teknik-tablo",
+      "local": "body",
+      "index": 55
+    },
+    {
+      "name": "Teknik Özellik Tablosu (Sanayi)",
+      "description": "Sanayi ürün sayfası için teknik özellik tablosu: mobilde yatay kaydırma + yapışkan ilk sütun, TSV olarak panoya kopyalama, yazdırma, isteğe bağlı sütun başlığına tıklayınca sıralama (sortable) ve belge ikonlu indirme bağlantıları (katalog, CE/ISO, çizim). Tablo sunucuda üç dilde çizilir; sayılar tr-TR ayraçlı ve <bdi dir=ltr> içindedir.",
+      "version": "1.0.0",
+      "icon": "table_chart",
+      "category": "page-list",
+      "desing": {
+        "max": "1100px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "sortable": false,
+        "stickyFirst": true,
+        "showCopy": false,
+        "showPrint": false,
+        "title": {
+          "tr": "Ürün özellikleri",
+          "en": "Product details",
+          "ar": "تفاصيل المنتج"
+        },
+        "tableLabel": {
+          "tr": "Ürün özellik tablosu",
+          "en": "Product detail table",
+          "ar": "جدول تفاصيل المنتج"
+        },
+        "copyLabel": {
+          "tr": "Tabloyu kopyala",
+          "en": "Copy table",
+          "ar": "انسخ الجدول"
+        },
+        "copiedLabel": {
+          "tr": "Tablo panoya kopyalandı.",
+          "en": "Table copied to clipboard.",
+          "ar": "تم نسخ الجدول إلى الحافظة."
+        },
+        "copyFailLabel": {
+          "tr": "Kopyalanamadı; tabloyu elle seçip kopyalayın.",
+          "en": "Could not copy; please select and copy the table manually.",
+          "ar": "تعذّر النسخ؛ يُرجى تحديد الجدول ونسخه يدويًا."
+        },
+        "printLabel": {
+          "tr": "Yazdır",
+          "en": "Print",
+          "ar": "طباعة"
+        },
+        "sortHint": {
+          "tr": "Sıralamak için sütun başlığına tıklayın.",
+          "en": "Click a column header to sort.",
+          "ar": "انقر على عنوان العمود للترتيب."
+        },
+        "sortedAsc": {
+          "tr": "{col} sütununa göre artan sıralandı.",
+          "en": "Sorted by {col}, ascending.",
+          "ar": "تم الترتيب تصاعديًا حسب العمود {col}."
+        },
+        "sortedDesc": {
+          "tr": "{col} sütununa göre azalan sıralandı.",
+          "en": "Sorted by {col}, descending.",
+          "ar": "تم الترتيب تنازليًا حسب العمود {col}."
+        },
+        "sortBy": {
+          "tr": "Sırala: {col}",
+          "en": "Sort by {col}",
+          "ar": "رتّب حسب {col}"
+        },
+        "downloadsTitle": {
+          "tr": "Belgeler ve indirmeler",
+          "en": "Documents and downloads",
+          "ar": "المستندات والتنزيلات"
+        },
+        "emptyText": {
+          "tr": "Teknik özellik verisi bulunmuyor.",
+          "en": "No technical specification data available.",
+          "ar": "لا تتوفر بيانات للمواصفات الفنية."
+        }
+      },
+      "data": {
+        "columns": [
+          {
+            "key": "ozellik",
+            "label": {
+              "tr": "Özellik",
+              "en": "Feature",
+              "ar": "الخاصية"
+            }
+          },
+          {
+            "key": "deger",
+            "label": {
+              "tr": "Değer",
+              "en": "Value",
+              "ar": "القيمة"
+            }
+          }
+        ],
+        "rows": [
+          {
+            "ozellik": {
+              "tr": "Ayar",
+              "en": "Karat",
+              "ar": "العيار"
+            },
+            "deger": {
+              "tr": "22 ayar (916)",
+              "en": "22K (916)",
+              "ar": "عيار 22 (916)"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "Ağırlık",
+              "en": "Weight",
+              "ar": "الوزن"
+            },
+            "deger": {
+              "tr": "24 gr",
+              "en": "24 g",
+              "ar": "24 غ"
+            }
+          },
+          {
+            "ozellik": {
+              "tr": "İşçilik",
+              "en": "Making charge",
+              "ar": "المصنعية"
+            },
+            "deger": {
+              "tr": "80 milyem",
+              "en": "80 per mille",
+              "ar": "80 ميليم"
+            }
+          }
+        ],
+        "downloads": []
+      },
+      "tags": [
+        "sanayi",
+        "teknik",
+        "tablo",
+        "industrial",
+        "specifications",
+        "rtl"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "v2inq7",
+      "path": "teknik-tablo",
+      "local": "body",
+      "index": 56
     }
   ]
 }

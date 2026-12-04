@@ -1,0 +1,66 @@
+{
+  "id": "aws8m6e7dq",
+  "name": {
+    "tr": "10 Gram Has Altın (Kartlı)",
+    "en": "10 g Fine Gold Bar (Carded)",
+    "ar": "سبيكة ذهب خالص 10 غرامات"
+  },
+  "description": {
+    "tr": "10 gr · 24 ayar (995) · işçilik 12 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+    "en": "10 g · 24K (995) · labour 12 per mille. Indicative price; final price set by live rate and weighing.",
+    "ar": "10 غ · عيار 24 (995) · المصنعية 12 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "path": "gram-10",
+  "icon": "diamond",
+  "category": "yatirim-altini",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "gu033e"
+    ],
+    "footer": []
+  },
+  "index": 9,
+  "url": "",
+  "text": {
+    "tr": "<p>10 gr · 24 ayar (995) · işçilik 12 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.</p><ul><li>Ayar (milyem damgası): 24 ayar (995)</li><li>Ağırlık: 10 gr</li><li>İşçilik: 12 milyem</li><li>Has altın gram tabanı (temsilî): 6.050 TL/g</li><li><strong>Fiyat (KDV dahil): 60.920 TL</strong></li></ul><p>Fiyat temsilîdir, canlı kur değildir; kesin bedel güncel kur ve mağazada tartımla belirlenir.</p>",
+    "en": "<p>10 g · 24K (995) · labour 12 per mille. Indicative price; final price set by live rate and weighing.</p><ul><li>Karat (fineness hallmark): 24K (995)</li><li>Weight: 10 g</li><li>Making charge: 12 per mille</li><li>Fine gold base per gram (indicative): 6.050 TL/g</li><li><strong>Price (VAT incl.): 60.920 TL</strong></li></ul><p>Indicative price, not a live rate; the final price is set by the current rate and weighing in store.</p>",
+    "ar": "<p>10 غ · عيار 24 (995) · المصنعية 12 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p><ul><li>العيار (دمغة الميليم): عيار 24 (995)</li><li>الوزن: 10 غ</li><li>المصنعية: 12 ميليم</li><li>سعر غرام الذهب الخالص (تقديري): 6.050 TL/g</li><li><strong>السعر (شامل الضريبة): 60.920 TL</strong></li></ul><p>السعر تقديري وليس سعرًا حيًا؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن في المتجر.</p>"
+  },
+  "title": {
+    "tr": "10 Gram Has Altın (Kartlı)",
+    "en": "10 g Fine Gold Bar (Carded)",
+    "ar": "سبيكة ذهب خالص 10 غرامات"
+  },
+  "date": "2026-12-03T14:02:23.186Z",
+  "update": "2026-12-03T21:49:44.343Z",
+  "desc": {
+    "ayar": {
+      "tr": "24 ayar (995)",
+      "en": "24K (995)",
+      "ar": "عيار 24 (995)"
+    },
+    "agirlik": {
+      "tr": "10 gr",
+      "en": "10 g",
+      "ar": "10 غ"
+    },
+    "iscilik": {
+      "tr": "12 milyem",
+      "en": "12 per mille",
+      "ar": "12 ميليم"
+    }
+  },
+  "price": 60920,
+  "stock": 25,
+  "stock_status": "in_stock",
+  "image": "/img/kuyumcu-magaza-ici.webp",
+  "badges": [],
+  "sku": "gram-10"
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Taksit Tablosu — banka × taksit",
+  "description": "Ürün sayfasında taksit seçenekleri (Ticimax/İdeaSoft paritesi #41): her kart programı için taksit sayısı, aylık ödeme ve toplam tutar. Fiyat sunucuda sayfa kaydından (page.price); oranlar desing.bankalar[].oranlar (vade farkı %), gösterilen taksitler desing.taksitler, taksit başına alt sınır desing.minTaksit. Faizsiz satır vurgulanır. Fiyat yoksa ya da ürün sayfası değilse blok basılmaz. Metinler lang.json (@installment-*@); sayılar sayfa diliyle; mantıksal CSS → RTL. Tutarlar bilgi amaçlıdır; kesin tutar ödeme adımında hesaplanır.",
+  "version": "1.0.0",
+  "icon": "credit_card",
+  "category": "e-commerce",
+  "subCategory": "pdp",
+  "tags": ["eticaret", "taksit", "installment", "pdp", "banka", "parite", "rtl"],
+  "desing": {
+    "max": "1200px",
+    "baslik": "",
+    "para": "₺",
+    "taksitler": "1,2,3,6,9,12",
+    "minTaksit": 0,
+    "yuvarlak": "16px",
+    "bg": "var(--mx-site-bg, #ffffff)",
+    "text": "var(--mx-site-text, #111318)",
+    "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 64%, var(--mx-site-bg, #ffffff))",
+    "kartBg": "var(--mx-site-surface, #f6f7f9)",
+    "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+    "accent": "var(--mx-site-primary, #2563eb)",
+    "bgcolor": "var(--mx-site-bg, #ffffff)",
+    "color": "var(--mx-site-text, #111318)",
+    "bankalar": [
+      { "ad": "Bonus", "oranlar": { "1": 0, "2": 0, "3": 3.49, "6": 6.89, "9": 10.39, "12": 13.99 } },
+      { "ad": "World", "oranlar": { "1": 0, "2": 1.99, "3": 3.59, "6": 6.99, "9": 10.49, "12": 14.19 } },
+      { "ad": "Maximum", "oranlar": { "1": 0, "2": 1.89, "3": 3.39, "6": 6.79, "9": 10.29, "12": 13.89 } },
+      { "ad": "Axess", "oranlar": { "1": 0, "3": 3.69, "6": 7.09, "9": 10.59, "12": 14.29 } }
+    ]
+  },
+  "data": [],
+  "veri": {
+    "statik": true,
+    "dinamik": true,
+    "kaynak": "page (price) + desing.bankalar",
+    "alanlar": {
+      "bankalar[].ad": "düz metin ya da dil sözlüğü (zorunlu)",
+      "bankalar[].renk": "isteğe bağlı vurgu rengi (#hex · var(--x) · rgb/hsl/color-mix)",
+      "bankalar[].oranlar": "{ taksit sayısı: vade farkı % } — 0 = faizsiz; listede olmayan taksit basılmaz",
+      "taksitler": "virgüllü taksit sayıları (1–36)",
+      "minTaksit": "taksit başına en düşük tutar (0 = sınır yok)",
+      "para": "para birimi simgesi"
+    }
+  }
+}

@@ -6,9 +6,9 @@
     "ar": "سوار كفّ · عيار 22"
   },
   "description": {
-    "tr": "Ayarlanabilir kapanışlı, sade kelepçe bilezik.",
-    "en": "A plain bangle with an adjustable closure.",
-    "ar": "سوار بسيط بإغلاق قابل للتعديل."
+    "tr": "",
+    "en": "",
+    "ar": ""
   },
   "keyword": {
     "tr": "",
@@ -18,7 +18,7 @@
   "path": "kelepce-bilezik-22",
   "icon": "diamond",
   "category": "bilezik",
-  "status": "play",
+  "status": "pause",
   "desing": {
     "header": [],
     "body": [
@@ -26,7 +26,7 @@
     ],
     "footer": []
   },
-  "index": 3,
+  "index": 15,
   "url": "",
   "text": {
     "tr": "<p>Ayarlanabilir kapanışlı, sade kelepçe bilezik.</p><ul><li>Ayar: 22 ayar</li><li>Ağırlık: 12,50 gr</li><li>Gram fiyatı (bilgilendirme amaçlı): 2.870,25 ₺</li><li>Altın bedeli: 35.878,00 ₺</li><li>İşçilik (ayrı): 1.500,00 ₺</li><li><strong>Toplam: 37.378,00 ₺</strong></li></ul><p>Fiyatlar bilgilendirme amaçlıdır, bağlayıcı değildir; kesin bedel mağazada tartım sonrası belirlenir.</p>",
@@ -39,7 +39,7 @@
     "ar": "سوار كفّ · عيار 22"
   },
   "date": "2026-10-30T18:37:44.999Z",
-  "update": "2026-11-14T14:37:25.790Z",
+  "update": "2026-12-03T14:02:23.434Z",
   "desc": {
     "ayar": {
       "tr": "22 ayar",

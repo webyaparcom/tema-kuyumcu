@@ -6,9 +6,9 @@
     "ar": "الخواتم"
   },
   "description": {
-    "tr": "Yüzükler",
-    "en": "Rings",
-    "ar": "الخواتم"
+    "tr": "",
+    "en": "",
+    "ar": ""
   },
   "keyword": {
     "tr": "",
@@ -18,7 +18,7 @@
   "path": "yuzuk",
   "icon": "diamond",
   "category": "",
-  "status": "play",
+  "status": "pause",
   "desing": {
     "header": [],
     "body": [
@@ -26,7 +26,7 @@
     ],
     "footer": []
   },
-  "index": 3,
+  "index": 6,
   "url": "",
   "text": {},
   "title": {
@@ -35,5 +35,5 @@
     "ar": "الخواتم"
   },
   "date": "2026-10-30T18:37:44.892Z",
-  "update": "2026-11-14T14:37:25.731Z"
+  "update": "2026-12-03T14:02:23.502Z"
 }

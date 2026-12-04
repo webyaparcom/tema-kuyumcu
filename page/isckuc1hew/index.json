@@ -6,9 +6,9 @@
     "ar": "سوار سلسلة · عيار 18"
   },
   "description": {
-    "tr": "Halka zincir örgülü, 19 cm.",
-    "en": "Link-chain weave, 19 cm.",
-    "ar": "بنسج سلسلة حلقية، 19 سم."
+    "tr": "",
+    "en": "",
+    "ar": ""
   },
   "keyword": {
     "tr": "",
@@ -18,7 +18,7 @@
   "path": "zincir-bileklik-18",
   "icon": "diamond",
   "category": "bilezik",
-  "status": "play",
+  "status": "pause",
   "desing": {
     "header": [],
     "body": [
@@ -26,7 +26,7 @@
     ],
     "footer": []
   },
-  "index": 2,
+  "index": 14,
   "url": "",
   "text": {
     "tr": "<p>Halka zincir örgülü, 19 cm.</p><ul><li>Ayar: 18 ayar</li><li>Ağırlık: 5,50 gr</li><li>Gram fiyatı (bilgilendirme amaçlı): 2.345,75 ₺</li><li>Altın bedeli: 12.902,00 ₺</li><li>İşçilik (ayrı): 825,00 ₺</li><li><strong>Toplam: 13.727,00 ₺</strong></li></ul><p>Fiyatlar bilgilendirme amaçlıdır, bağlayıcı değildir; kesin bedel mağazada tartım sonrası belirlenir.</p>",
@@ -39,7 +39,7 @@
     "ar": "سوار سلسلة · عيار 18"
   },
   "date": "2026-10-30T18:37:45.020Z",
-  "update": "2026-11-14T14:37:25.798Z",
+  "update": "2026-12-03T14:02:23.423Z",
   "desc": {
     "ayar": {
       "tr": "18 ayar",

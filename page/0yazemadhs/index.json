@@ -1,0 +1,39 @@
+{
+  "id": "0yazemadhs",
+  "name": {
+    "tr": "Set Takım",
+    "en": "Jewellery Sets",
+    "ar": "أطقم مجوهرات"
+  },
+  "description": {
+    "tr": "Set Takım",
+    "en": "Jewellery Sets",
+    "ar": "أطقم مجوهرات"
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "path": "set",
+  "icon": "diamond",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "fo1y1g"
+    ],
+    "footer": []
+  },
+  "index": 0,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Set Takım",
+    "en": "Jewellery Sets",
+    "ar": "أطقم مجوهرات"
+  },
+  "date": "2026-12-03T14:02:23.150Z",
+  "update": "2026-12-03T21:49:44.321Z"
+}

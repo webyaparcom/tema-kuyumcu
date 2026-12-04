@@ -1,18 +1,18 @@
 {
   "data": [
     {
-      "id": "xm0md6h1e1",
+      "id": "0yazemadhs",
       "name": {
-        "tr": "Küpeler",
-        "en": "Earrings",
-        "ar": "الأقراط"
+        "tr": "Set Takım",
+        "en": "Jewellery Sets",
+        "ar": "أطقم مجوهرات"
       },
       "description": {
-        "tr": "Küpeler",
-        "en": "Earrings",
-        "ar": "الأقراط"
+        "tr": "Set Takım",
+        "en": "Jewellery Sets",
+        "ar": "أطقم مجوهرات"
       },
-      "path": "kupe",
+      "path": "set",
       "icon": "diamond",
       "category": "",
       "status": "play",
@@ -26,18 +26,18 @@
       "index": 0
     },
     {
-      "id": "yphzp7ivl3",
+      "id": "ttv8fmas0g",
       "name": {
-        "tr": "Bilezik ve bileklik",
-        "en": "Bangles and bracelets",
-        "ar": "الأساور"
+        "tr": "Ziynet Altını",
+        "en": "Gold Coins",
+        "ar": "ليرات ذهبية"
       },
       "description": {
-        "tr": "Bilezik ve bileklik",
-        "en": "Bangles and bracelets",
-        "ar": "الأساور"
+        "tr": "Ziynet Altını",
+        "en": "Gold Coins",
+        "ar": "ليرات ذهبية"
       },
-      "path": "bilezik",
+      "path": "ziynet-altini",
       "icon": "diamond",
       "category": "",
       "status": "play",
@@ -51,18 +51,18 @@
       "index": 1
     },
     {
-      "id": "y76mx2xwdv",
+      "id": "2rjvhduevd",
       "name": {
-        "tr": "Kolyeler",
-        "en": "Necklaces",
-        "ar": "القلادات"
+        "tr": "Yatırım Altını",
+        "en": "Investment Gold",
+        "ar": "ذهب استثماري"
       },
       "description": {
-        "tr": "Kolyeler",
-        "en": "Necklaces",
-        "ar": "القلادات"
+        "tr": "Yatırım Altını",
+        "en": "Investment Gold",
+        "ar": "ذهب استثماري"
       },
-      "path": "kolye",
+      "path": "yatirim-altini",
       "icon": "diamond",
       "category": "",
       "status": "play",
@@ -76,18 +76,43 @@
       "index": 2
     },
     {
-      "id": "heleulhq7c",
+      "id": "xm0md6h1e1",
       "name": {
-        "tr": "Yüzükler",
-        "en": "Rings",
-        "ar": "الخواتم"
+        "tr": "Küpeler",
+        "en": "Earrings",
+        "ar": "الأقراط"
       },
       "description": {
-        "tr": "Yüzükler",
-        "en": "Rings",
-        "ar": "الخواتم"
+        "tr": "",
+        "en": "",
+        "ar": ""
       },
-      "path": "yuzuk",
+      "path": "kupe",
+      "icon": "diamond",
+      "category": "",
+      "status": "pause",
+      "desing": {
+        "header": [],
+        "body": [
+          "fo1y1g"
+        ],
+        "footer": []
+      },
+      "index": 3
+    },
+    {
+      "id": "yphzp7ivl3",
+      "name": {
+        "tr": "Bilezik",
+        "en": "Bangles",
+        "ar": "أساور"
+      },
+      "description": {
+        "tr": "Bilezik",
+        "en": "Bangles",
+        "ar": "أساور"
+      },
+      "path": "bilezik",
       "icon": "diamond",
       "category": "",
       "status": "play",
@@ -98,7 +123,57 @@
         ],
         "footer": []
       },
-      "index": 3
+      "index": 4
+    },
+    {
+      "id": "y76mx2xwdv",
+      "name": {
+        "tr": "Kolyeler",
+        "en": "Necklaces",
+        "ar": "القلادات"
+      },
+      "description": {
+        "tr": "",
+        "en": "",
+        "ar": ""
+      },
+      "path": "kolye",
+      "icon": "diamond",
+      "category": "",
+      "status": "pause",
+      "desing": {
+        "header": [],
+        "body": [
+          "fo1y1g"
+        ],
+        "footer": []
+      },
+      "index": 5
+    },
+    {
+      "id": "heleulhq7c",
+      "name": {
+        "tr": "Yüzükler",
+        "en": "Rings",
+        "ar": "الخواتم"
+      },
+      "description": {
+        "tr": "",
+        "en": "",
+        "ar": ""
+      },
+      "path": "yuzuk",
+      "icon": "diamond",
+      "category": "",
+      "status": "pause",
+      "desing": {
+        "header": [],
+        "body": [
+          "fo1y1g"
+        ],
+        "footer": []
+      },
+      "index": 6
     }
   ],
   "desc": []

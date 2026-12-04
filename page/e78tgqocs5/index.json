@@ -6,9 +6,9 @@
     "ar": "أقراط قطرة · عيار 14"
   },
   "description": {
-    "tr": "Hafif, günlük ve davet kullanımına uygun.",
-    "en": "Light, for daily and evening wear.",
-    "ar": "خفيفة، تناسب الاستخدام اليومي والسهرات."
+    "tr": "",
+    "en": "",
+    "ar": ""
   },
   "keyword": {
     "tr": "",
@@ -18,7 +18,7 @@
   "path": "damla-kupe-14",
   "icon": "diamond",
   "category": "kupe",
-  "status": "play",
+  "status": "pause",
   "desing": {
     "header": [],
     "body": [
@@ -26,7 +26,7 @@
     ],
     "footer": []
   },
-  "index": 1,
+  "index": 13,
   "url": "",
   "text": {
     "tr": "<p>Hafif, günlük ve davet kullanımına uygun.</p><ul><li>Ayar: 14 ayar</li><li>Ağırlık: 3,20 gr</li><li>Gram fiyatı (bilgilendirme amaçlı): 1.830,00 ₺</li><li>Altın bedeli: 5.856,00 ₺</li><li>İşçilik (ayrı): 512,00 ₺</li><li><strong>Toplam: 6.368,00 ₺</strong></li></ul><p>Fiyatlar bilgilendirme amaçlıdır, bağlayıcı değildir; kesin bedel mağazada tartım sonrası belirlenir.</p>",
@@ -39,7 +39,7 @@
     "ar": "أقراط قطرة · عيار 14"
   },
   "date": "2026-10-30T18:37:45.037Z",
-  "update": "2026-11-14T14:37:25.805Z",
+  "update": "2026-12-03T14:02:23.414Z",
   "desc": {
     "ayar": {
       "tr": "14 ayar",

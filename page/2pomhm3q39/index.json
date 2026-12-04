@@ -6,9 +6,9 @@
     "ar": "خاتم سوليتير · عيار 18"
   },
   "description": {
-    "tr": "Klasik altı tırnak montür; ince ve zarif.",
-    "en": "Classic six-claw setting; slim and elegant.",
-    "ar": "تركيب كلاسيكي بستة مخالب؛ نحيف وأنيق."
+    "tr": "",
+    "en": "",
+    "ar": ""
   },
   "keyword": {
     "tr": "",
@@ -18,7 +18,7 @@
   "path": "tek-tas-yuzuk-18",
   "icon": "diamond",
   "category": "yuzuk",
-  "status": "play",
+  "status": "pause",
   "desing": {
     "header": [],
     "body": [
@@ -26,7 +26,7 @@
     ],
     "footer": []
   },
-  "index": 8,
+  "index": 20,
   "url": "",
   "text": {
     "tr": "<p>Klasik altı tırnak montür; ince ve zarif.</p><ul><li>Ayar: 18 ayar</li><li>Ağırlık: 3,10 gr</li><li>Gram fiyatı (bilgilendirme amaçlı): 2.345,75 ₺</li><li>Altın bedeli: 7.272,00 ₺</li><li>İşçilik (ayrı): 558,00 ₺</li><li><strong>Toplam: 7.830,00 ₺</strong></li></ul><p>Fiyatlar bilgilendirme amaçlıdır, bağlayıcı değildir; kesin bedel mağazada tartım sonrası belirlenir.</p>",
@@ -39,7 +39,7 @@
     "ar": "خاتم سوليتير · عيار 18"
   },
   "date": "2026-10-30T18:37:44.933Z",
-  "update": "2026-11-14T14:37:25.753Z",
+  "update": "2026-12-03T14:02:23.480Z",
   "desc": {
     "ayar": {
       "tr": "18 ayar",

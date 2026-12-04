@@ -6,9 +6,9 @@
     "ar": "دبلة زفاف كلاسيكية · عيار 22"
   },
   "description": {
-    "tr": "Klasik düz model, konforlu iç yüzey; ölçü mağazada ücretsiz alınır.",
-    "en": "A classic plain band with a comfort-fit interior; free sizing at the boutique.",
-    "ar": "دبلة كلاسيكية سادة بسطح داخلي مريح؛ القياس مجاني في المتجر."
+    "tr": "",
+    "en": "",
+    "ar": ""
   },
   "keyword": {
     "tr": "",
@@ -18,7 +18,7 @@
   "path": "duz-alyans-22",
   "icon": "diamond",
   "category": "yuzuk",
-  "status": "play",
+  "status": "pause",
   "desing": {
     "header": [],
     "body": [
@@ -26,7 +26,7 @@
     ],
     "footer": []
   },
-  "index": 0,
+  "index": 12,
   "url": "",
   "text": {
     "tr": "<p>Klasik düz model, konforlu iç yüzey; ölçü mağazada ücretsiz alınır.</p><ul><li>Ayar: 22 ayar</li><li>Ağırlık: 4,50 gr</li><li>Gram fiyatı (bilgilendirme amaçlı): 2.870,25 ₺</li><li>Altın bedeli: 12.916,00 ₺</li><li>İşçilik (ayrı): 540,00 ₺</li><li><strong>Toplam: 13.456,00 ₺</strong></li></ul><p>Fiyatlar bilgilendirme amaçlıdır, bağlayıcı değildir; kesin bedel mağazada tartım sonrası belirlenir.</p>",
@@ -39,7 +39,7 @@
     "ar": "دبلة زفاف كلاسيكية · عيار 22"
   },
   "date": "2026-11-05T22:24:09.206Z",
-  "update": "2026-11-14T14:37:25.813Z",
+  "update": "2026-12-03T14:02:23.404Z",
   "desc": {
     "ayar": {
       "tr": "22 ayar",

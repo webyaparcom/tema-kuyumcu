@@ -1,0 +1,53 @@
+<section class="modulex-ett" id="modulex-ett-{{id}}" aria-labelledby="modulex-ett-{{id}}-h">
+  <div class="modulex-ett-ic">
+    <header class="modulex-ett-bas">
+      <h2 class="modulex-ett-baslik" id="modulex-ett-{{id}}-h">{{ettbaslik}}</h2>
+      <p class="modulex-ett-fiyat"><span>@installment-cash@</span> <strong>{{ettfiyat}}</strong></p>
+    </header>
+    <div class="modulex-ett-kartlar">{{ettkartlar}}</div>
+    <p class="modulex-ett-not">@installment-note@</p>
+  </div>
+</section>
+
+<style>
+  /* eticaret-taksit-tablosu — banka × taksit tablosu (19 Kas 2026, parite #41). Renkler desing + var(--mx-site-*); mantıksal CSS → RTL. */
+  .modulex-ett { box-sizing: border-box; width: 100%; padding: clamp(28px, 5vw, 56px) 20px; background: --bg--; color: --text--; font-size: 1rem; line-height: 1.5; }
+  .modulex-ett *, .modulex-ett *::before, .modulex-ett *::after { box-sizing: border-box; }
+  /* ham/css.css «* { font-size: 14px }» kalıtımını keser */
+  .modulex-ett :where(*) { font-size: inherit; font-weight: inherit; line-height: inherit; }
+  .modulex-ett-ic { max-width: --max--; margin-inline: auto; }
+  .modulex-ett-bas { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: baseline; justify-content: space-between; margin-block-end: 18px; }
+  .modulex-ett-baslik { margin: 0; font-size: 1.35rem; font-weight: 800; line-height: 1.25; }
+  .modulex-ett-fiyat { margin: 0; color: --muted--; }
+  .modulex-ett-fiyat strong { color: --text--; font-weight: 800; }
+  /* 3 sütun (taksit · aylık · toplam) nowrap ~300px ister; 240px'te «Toplam» sütunu kesiliyordu (19 Kas canlı kanıt) → 300px + kart içi yatay kaydırma yedeği */
+  .modulex-ett-kartlar { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+  .modulex-ett-kart {
+    --ett-banka: --accent--;
+    min-width: 0; overflow-x: auto; background: --kartBg--; border: 1px solid --cizgi--; border-radius: --yuvarlak--;
+    border-block-start: 4px solid var(--ett-banka);
+    animation: modulexEttIn 0.45s ease both; animation-delay: calc(var(--ett-sira, 0) * 60ms);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  .modulex-ett-kart:hover { transform: translateY(-2px); box-shadow: 0 10px 28px color-mix(in srgb, --text-- 12%, transparent); }
+  @keyframes modulexEttIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .modulex-ett-banka { margin: 0; padding: 12px 16px; font-size: 1.05rem; font-weight: 700; color: var(--ett-banka); }
+  .modulex-ett-tablo { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .modulex-ett-tablo th, .modulex-ett-tablo td { padding: 8px 12px; text-align: end; border-block-start: 1px solid --cizgi--; white-space: nowrap; }
+  .modulex-ett-tablo th:first-child { text-align: start; }
+  .modulex-ett-tablo thead th { color: --muted--; font-size: 0.8rem; font-weight: 600; }
+  .modulex-ett-tablo tbody th { font-weight: 700; }
+  .modulex-ett-tablo tbody tr { transition: background-color 0.2s ease; }
+  .modulex-ett-tablo tbody tr:hover { background: color-mix(in srgb, var(--ett-banka) 8%, transparent); }
+  .modulex-ett-faizsiz td { color: var(--ett-banka); font-weight: 700; }
+  .modulex-ett-not { margin: 14px 0 0; color: --muted--; font-size: 0.85rem; }
+  @media (max-width: 767px) {
+    .modulex-ett { padding-inline: 12px; }
+    .modulex-ett-kartlar { grid-template-columns: minmax(0, 1fr); }
+    .modulex-ett-tablo th, .modulex-ett-tablo td { padding-inline: 12px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .modulex-ett-kart, .modulex-ett-tablo tbody tr { animation: none; transition: none; }
+    .modulex-ett-kart:hover { transform: none; }
+  }
+</style>

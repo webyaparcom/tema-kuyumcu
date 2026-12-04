@@ -1,0 +1,66 @@
+{
+  "id": "w2rmfqubok",
+  "name": {
+    "tr": "Reşat Altın",
+    "en": "Reşat Gold Coin",
+    "ar": "ليرة رشاد الذهبية"
+  },
+  "description": {
+    "tr": "7,216 gr · 22 ayar (916) · işçilik 60 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.",
+    "en": "7.216 g · 22K (916) · labour 60 per mille. Indicative price; final price set by live rate and weighing.",
+    "ar": "7.216 غ · عيار 22 (916) · المصنعية 60 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن."
+  },
+  "keyword": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "path": "resat",
+  "icon": "diamond",
+  "category": "ziynet-altini",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "d9uyjz"
+    ],
+    "footer": []
+  },
+  "index": 3,
+  "url": "",
+  "text": {
+    "tr": "<p>7,216 gr · 22 ayar (916) · işçilik 60 milyem. Fiyat temsilîdir; kesin bedel güncel kur ve tartımla belirlenir.</p><ul><li>Ayar (milyem damgası): 22 ayar (916)</li><li>Ağırlık: 7,216 gr</li><li>İşçilik: 60 milyem</li><li>Has altın gram tabanı (temsilî): 6.050 TL/g</li><li>7,216 g · 22 ayar · tuğralı basım; takılık (kulplu) seçeneği</li><li><strong>Fiyat (KDV dahil): 42.610 TL</strong></li></ul><p>Fiyat temsilîdir, canlı kur değildir; kesin bedel güncel kur ve mağazada tartımla belirlenir.</p>",
+    "en": "<p>7.216 g · 22K (916) · labour 60 per mille. Indicative price; final price set by live rate and weighing.</p><ul><li>Karat (fineness hallmark): 22K (916)</li><li>Weight: 7.216 g</li><li>Making charge: 60 per mille</li><li>Fine gold base per gram (indicative): 6.050 TL/g</li><li>7.216 g · 22K · tughra strike; loop option</li><li><strong>Price (VAT incl.): 42.610 TL</strong></li></ul><p>Indicative price, not a live rate; the final price is set by the current rate and weighing in store.</p>",
+    "ar": "<p>7.216 غ · عيار 22 (916) · المصنعية 60 ميليم. السعر تقديري؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن.</p><ul><li>العيار (دمغة الميليم): عيار 22 (916)</li><li>الوزن: 7.216 غ</li><li>المصنعية: 60 ميليم</li><li>سعر غرام الذهب الخالص (تقديري): 6.050 TL/g</li><li>7.216 غ · عيار 22 · إصدار بالطغراء؛ خيار بعروة</li><li><strong>السعر (شامل الضريبة): 42.610 TL</strong></li></ul><p>السعر تقديري وليس سعرًا حيًا؛ يُحدَّد السعر النهائي حسب السعر الحالي والوزن في المتجر.</p>"
+  },
+  "title": {
+    "tr": "Reşat Altın",
+    "en": "Reşat Gold Coin",
+    "ar": "ليرة رشاد الذهبية"
+  },
+  "date": "2026-12-03T14:02:23.262Z",
+  "update": "2026-12-03T21:49:44.392Z",
+  "desc": {
+    "ayar": {
+      "tr": "22 ayar (916)",
+      "en": "22K (916)",
+      "ar": "عيار 22 (916)"
+    },
+    "agirlik": {
+      "tr": "7,216 gr",
+      "en": "7.216 g",
+      "ar": "7.216 غ"
+    },
+    "iscilik": {
+      "tr": "60 milyem",
+      "en": "60 per mille",
+      "ar": "60 ميليم"
+    }
+  },
+  "price": 42610,
+  "stock": 25,
+  "stock_status": "in_stock",
+  "image": "/img/kuyumcu-urun-kolye-2.webp",
+  "badges": [],
+  "sku": "resat"
+}
