@@ -1,7 +1,7 @@
 {
-  "name": "Zümra Kuyum",
-  "short_name": "Zümra Kuyum",
-  "description": "Zümra Kuyum: 14, 18 ve 22 ayar yüzük, kolye, bilezik ve küpeler; gram, ayar ve işçilik ayrı gösterilir. Gram fiyatları bilgilendirme amaçlıdır. (Demo site)",
+  "name": "Cevdet Mücevherat",
+  "short_name": "Cevdet Mücev",
+  "description": "Cevdet Mücevherat: 14, 18 ve 22 ayar yüzük, kolye, bilezik ve küpeler; gram, ayar ve işçilik ayrı gösterilir. Gram fiyatları bilgilendirme amaçlıdır. (Demo site)",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",

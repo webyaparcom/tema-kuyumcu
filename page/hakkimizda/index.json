@@ -20,9 +20,9 @@
   },
   "pathnext": "",
   "description": {
-    "tr": "Zümra Kuyum hikâyesi.",
-    "en": "The story of Zumra Kuyum.",
-    "ar": "قصة زمرة كويوم."
+    "tr": "Cevdet Mücevherat hikâyesi.",
+    "en": "The story of Cevdet Mücevherat.",
+    "ar": "قصة Cevdet Mücevherat."
   },
   "spot": {
     "tr": "",
@@ -41,6 +41,6 @@
     "ar": ""
   },
   "text": {},
-  "update": "2026-12-03T21:49:44.529Z",
+  "update": "2026-12-04T08:13:46.759Z",
   "date": "2026-10-30"
 }
