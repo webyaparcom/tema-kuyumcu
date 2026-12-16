@@ -34,9 +34,9 @@
       "ar": "آخر تحديث"
     },
     "disclaimer": {
-      "tr": "Bu fiyatlar bilgilendirme amaçlıdır, bağlayıcı değildir ve canlı veri değildir; elle girilmiş örnek değerlerdir. Güncel fiyat için mağazamıza danışınız.",
-      "en": "These prices are for information only, are not binding and are not live data; they are manually entered sample values. Please contact our store for the current price.",
-      "ar": "هذه الأسعار للاطلاع فقط وغير ملزمة وليست بيانات مباشرة؛ إنما هي قيم تجريبية أُدخلت يدويًا. يُرجى مراجعة متجرنا لمعرفة السعر الحالي."
+      "tr": "Bu fiyatlar elle girilmiş örnek değerlerdir. Güncel fiyat için mağazamıza danışınız.",
+      "en": "These prices are manually entered sample values. Please contact our store for the current price.",
+      "ar": "إنما هي قيم تجريبية أُدخلت يدويًا. يُرجى مراجعة متجرنا لمعرفة السعر الحالي."
     },
     "pauseLabel": {
       "tr": "Bandı durdur",

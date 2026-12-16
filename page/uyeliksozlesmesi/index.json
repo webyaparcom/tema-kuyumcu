@@ -28,7 +28,7 @@
   "url": "",
   "text": {
     "tr": "<h2>Üyelik Sözleşmesi</h2>\n<p>Bu demo sitede üyelik sistemi yoktur.</p>\n<p><em>Bu metin demo amaçlı örnektir; hukuki danışmanlık yerine geçmez.</em></p>",
-    "en": "<h2>Membership Agreement</h2>\n<p>This demo site has no membership system.</p>\n<p><em>This text is a sample for demonstration purposes and is not legal advice.</em></p>",
+    "en": "<h2>Membership Agreement</h2>\n<p>This has no membership system.</p>\n<p><em>This text is a sample for demonstration purposes and is not legal advice.</em></p>",
     "ar": "<h2>اتفاقية العضوية</h2>\n<p>لا يوجد نظام عضوية في هذا الموقع التجريبي.</p>\n<p><em>هذا النص مثال لأغراض العرض التجريبي ولا يُعدّ استشارة قانونية.</em></p>"
   },
   "title": {

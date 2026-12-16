@@ -17,7 +17,7 @@ let spKupon = "";
 let spKuponSatir = "";
 if (spAcik) {
   const demo = typeof spDesing.demoKuponlar === "string" ? spDesing.demoKuponlar.slice(0, 2000) : "";
-  spKupon = `<div class="modulex-sp-coupon" data-sp-coupon data-sp-demo="${spEsc(demo)}"
+  spKupon = `<div class="modulex-sp-coupon" data-sp-coupon data-sp-demo="${spEsc}"
     data-t-c-applied="@coupon-applied@" data-t-c-removed="@coupon-removed@" data-t-c-yok="@coupon-invalid@"
     data-t-c-pasif="@coupon-invalid@" data-t-c-baslamadi="@coupon-not-started@" data-t-c-suresi-doldu="@coupon-expired@"
     data-t-c-limit="@coupon-limit@" data-t-c-kisi-limit="@coupon-limit@" data-t-c-min-sepet="@coupon-min@"

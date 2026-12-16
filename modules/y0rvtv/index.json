@@ -167,8 +167,8 @@
       "ar": "حوالة بنكية / EFT"
     },
     "odemeKart": {
-      "tr": "Kredi / banka kartı (demo)",
-      "en": "Credit / debit card (demo)",
+      "tr": "Kredi / banka kartı ",
+      "en": "Credit / debit card ",
       "ar": "بطاقة ائتمان / خصم (تجريبي)"
     },
     "demoNote": {

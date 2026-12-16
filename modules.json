@@ -168,8 +168,8 @@
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "speed": 40,
         "title": {
-          "tr": "Canlı altın fiyatları (demo)",
-          "en": "Live gold prices (demo)",
+          "tr": "Canlı altın fiyatları",
+          "en": "Live gold prices",
           "ar": "أسعار الذهب المباشرة (تجريبي)"
         },
         "karatFmt": {
@@ -188,7 +188,7 @@
           "ar": "آخر تحديث"
         },
         "disclaimer": {
-          "tr": "Gram fiyatları bilgilendirme amaçlıdır, bağlayıcı değildir ve canlı veri değildir; elle girilmiş örnek değerlerdir. Ürün bedeli gram, ayar ve işçilik olarak ayrı gösterilir.",
+          "tr": "Gram fiyatları; elle girilmiş örnek değerlerdir. Ürün bedeli gram, ayar ve işçilik olarak ayrı gösterilir.",
           "en": "Gram prices are for information only, are not binding and are not live data; they are manually entered sample values. The product price is shown by weight, karat and making charge separately.",
           "ar": "أسعار الغرام للاطلاع فقط وغير ملزمة وليست بيانات مباشرة؛ إنما هي قيم تجريبية أُدخلت يدويًا. ويُعرض سعر المنتج مفصّلًا بالوزن والعيار والمصنعية."
         },
@@ -551,8 +551,8 @@
           "ar": "تم استلام اشتراكك في النشرة. شكرًا لك!"
         },
         "copyright": {
-          "tr": "Cevdet Mücevherat © 2026 — demo site.",
-          "en": "Cevdet Mücevherat © 2026 — demo site.",
+          "tr": "Cevdet Mücevherat © 2026",
+          "en": "Cevdet Mücevherat © 2026",
           "ar": "Cevdet Mücevherat © 2026 — موقع تجريبي."
         },
         "newsletter_url": "",
@@ -576,7 +576,7 @@
             },
             "desc": {
               "tr": "Demo sitedir; gerçek ödeme alınmaz.",
-              "en": "This is a demo site; no real payment is taken.",
+              "en": "This is a; no real payment is taken.",
               "ar": "هذا موقع تجريبي؛ لا يتم تحصيل دفعات حقيقية."
             }
           },
@@ -3154,8 +3154,8 @@
           "ar": "حوالة بنكية / EFT"
         },
         "odemeKart": {
-          "tr": "Kredi / banka kartı (demo)",
-          "en": "Credit / debit card (demo)",
+          "tr": "Kredi / banka kartı",
+          "en": "Credit / debit card",
           "ar": "بطاقة ائتمان / خصم (تجريبي)"
         },
         "demoNote": {
@@ -3175,7 +3175,7 @@
       "index": 21
     },
     {
-      "name": "Ödeme (Demo)",
+      "name": "Ödeme",
       "description": "Statik e-ticaret demosu için SAHTE ödeme adımı: sepet özeti → iletişim/adres formu → ödeme yöntemi (kart / havale / kapıda) → kart formu (Luhn, SKT, CVC; hiçbir kart verisi saklanmaz, gönderilmez, günlüğe yazılmaz) → «3D Secure» SMS simülasyonu (doğru / yanlış / iptal / başarısız dene, failRate) → MxStore.siparis.olustur ile DEMO- numaralı kayıt → sipariş-tamam sayfasına yönlendirme. Üstte kalıcı DEMO uyarısı; TR/EN/AR, Arapçada RTL. API gerekmez.",
       "version": "1.0.0",
       "icon": "credit_score",
@@ -3426,8 +3426,8 @@
           "ar": "الدفع عند الاستلام"
         },
         "methodKapidaDesc": {
-          "tr": "Teslimatta ödenir (demo)",
-          "en": "Pay on delivery (demo)",
+          "tr": "Teslimatta ödenir",
+          "en": "Pay on delivery",
           "ar": "الدفع عند التسليم (تجريبي)"
         },
         "havaleInfo": {
@@ -3586,8 +3586,8 @@
           "ar": "جارٍ معالجة الدفع…"
         },
         "successText": {
-          "tr": "Ödeme onaylandı (demo). Siparişiniz oluşturuldu; yönlendiriliyorsunuz…",
-          "en": "Payment approved (demo). Your order has been created; redirecting you…",
+          "tr": "Ödeme onaylandı. Siparişiniz oluşturuldu; yönlendiriliyorsunuz…",
+          "en": "Payment approved. Your order has been created; redirecting you…",
           "ar": "تمت الموافقة على الدفع (تجريبي). تم إنشاء طلبك؛ جارٍ تحويلك…"
         },
         "successTitle": {
@@ -3932,8 +3932,8 @@
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "speed": 40,
         "title": {
-          "tr": "Canlı altın fiyatları (demo)",
-          "en": "Live gold prices (demo)",
+          "tr": "Canlı altın fiyatları",
+          "en": "Live gold prices",
           "ar": "أسعار الذهب المباشرة (تجريبي)"
         },
         "karatFmt": {
@@ -3952,7 +3952,7 @@
           "ar": "آخر تحديث"
         },
         "disclaimer": {
-          "tr": "Gram fiyatları bilgilendirme amaçlıdır, bağlayıcı değildir ve canlı veri değildir; elle girilmiş örnek değerlerdir. Ürün bedeli gram, ayar ve işçilik olarak ayrı gösterilir.",
+          "tr": "Gram fiyatları; elle girilmiş örnek değerlerdir. Ürün bedeli gram, ayar ve işçilik olarak ayrı gösterilir.",
           "en": "Gram prices are for information only, are not binding and are not live data; they are manually entered sample values. The product price is shown by weight, karat and making charge separately.",
           "ar": "أسعار الغرام للاطلاع فقط وغير ملزمة وليست بيانات مباشرة؛ إنما هي قيم تجريبية أُدخلت يدويًا. ويُعرض سعر المنتج مفصّلًا بالوزن والعيار والمصنعية."
         },
@@ -4098,7 +4098,7 @@
           "ar": "الوزن والعيار والمصنعية منفصلة"
         },
         "description": {
-          "tr": "Takı bedeli üç kalemden oluşur: altının gram fiyatı × ağırlık, ayar ve işçilik. Aşağıdaki gram fiyatları bilgilendirme amaçlıdır, bağlayıcı değildir ve canlı veri değildir; son güncelleme 30 Ekim 2026 10:30 (örnek). Kesin bedel mağazada tartım sonrası belirlenir.",
+          "tr": "Takı bedeli üç kalemden oluşur: altının gram fiyatı × ağırlık, ayar ve işçilik. Aşağıdaki gram fiyatları. Kesin bedel mağazada tartım sonrası belirlenir.",
           "en": "A piece’s price has three parts: the gold price per gram × weight, the karat and the making charge. The gram prices below are for information only, are not binding and are not live data; last updated 30 October 2026 10:30 (sample). The exact price is set at the boutique after weighing.",
           "ar": "يتكوّن سعر القطعة من ثلاثة أجزاء: سعر غرام الذهب × الوزن، والعيار، والمصنعية. أسعار الغرام أدناه للاطلاع فقط وغير ملزمة وليست بيانات مباشرة؛ آخر تحديث 30 أكتوبر 2026 الساعة 10:30 (تجريبي). ويُحدَّد السعر النهائي في المتجر بعد الوزن."
         },

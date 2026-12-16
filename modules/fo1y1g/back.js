@@ -1,5 +1,5 @@
 /* eticaret-urun-vitrin v2 (25 Eki 2026) — modern urun vitrini.
-   Veri: webmakerdata.products.data (canli katalog) > json.data.products (demo).
+   Veri: webmakerdata.products.data (canli katalog) > json.data.products.
    Kart: tam kart tiklanabilir (ad linki kartin uzerine yayilir), gorsel, rozet, ad, aciklama
    parcasi, fiyat (yoksa blok gizlenir), sepete ekle (kart linkini tetiklemez).
    Kategori cipleri (filtre) modulun icindedir: urunlerin category alanindan turetilir + "Tumu".
